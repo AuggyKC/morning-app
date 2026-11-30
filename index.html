@@ -543,14 +543,20 @@
 // ============================================================
 const CALENDAR_DATA = [
   {"time": "All Day", "name": "Stay at Hampton Inn Wichita Northwest", "type": "allday", "detail": "10047 West 29th Street North, Wichita, KS 67205"},
-  {"time": "11:00 AM", "name": "Circus", "type": "meeting", "detail": "AXS"}
+  {"time": "7:45 AM", "name": "Maids-Cleaning Red Star", "type": "meeting", "detail": ""},
+  {"time": "9:00 AM", "name": "Maids- Home", "type": "meeting", "detail": ""},
+  {"time": "10:00 AM", "name": "MOVPC Weekly Meeting", "type": "call", "detail": "Zoom"},
+  {"time": "1:30 PM", "name": "J&J Retail Partnership Call", "type": "call", "detail": "Microsoft Teams Meeting"},
+  {"time": "2:00 PM", "name": "Meeting with Dr. Jones", "type": "meeting", "detail": ""}
 ];
 
 const TASKS_TODAY = [
-  {"name": "Emily instrument"},
-  {"name": "Gunner and Izzy Activities"},
-  {"name": "Kids Activities-"},
-  {"name": "Water House Plants"}
+  {"name": "Maids"},
+  {"name": "Nova refill carprofen"},
+  {"name": "Project Give"},
+  {"name": "St Paul's G Application"},
+  {"name": "Projections"},
+  {"name": "Raises"}
 ];
 
 const TASKS_OVERDUE = [
@@ -575,7 +581,6 @@ const TASKS_OVERDUE = [
   {"name": "Oil Treatment", "date": "Sep 26"},
   {"name": "Apple Arcade games", "date": "Sep 26"},
   {"name": "Heirloom", "date": "Oct 11"},
-  {"name": "Reconciliations", "date": "Nov 12"},
   {"name": "Mouse poison", "date": "Nov 13"},
   {"name": "AI Marketing", "date": "Nov 13"},
   {"name": "Research New Phones", "date": "Nov 13"},
@@ -585,27 +590,32 @@ const TASKS_OVERDUE = [
   {"name": "Tours For Gunner", "date": "Nov 14"},
   {"name": "Post social", "date": "Nov 14"},
   {"name": "Menu", "date": "Nov 14"},
-  {"name": "Isabella Pictures", "date": "Nov 14"},
   {"name": "Ant Treatment", "date": "Nov 15"},
   {"name": "ACH Approvals", "date": "Nov 20"},
-  {"name": "Pay Mortgage", "date": "Nov 24"},
-  {"name": "Costa Rica", "date": "Nov 25"},
-  {"name": "Process Maids Invoices", "date": "Nov 25"},
-  {"name": "Raises", "date": "Nov 26"},
-  {"name": "Rent - Oct", "date": "Nov 26"},
-  {"name": "Google Invoice", "date": "Nov 26"},
   {"name": "Brazil Sporting Trip", "date": "Nov 27"},
-  {"name": "Meds", "date": "Nov 27"},
   {"name": "RS Water Plants", "date": "Nov 27"},
-  {"name": "Crossroads-Refine City", "date": "Nov 28"}
+  {"name": "Reconciliations", "date": "Nov 29"},
+  {"name": "CR Reimbursement", "date": "Nov 29"},
+  {"name": "Gunner Math Test", "date": "Nov 29"},
+  {"name": "Emily instrument", "date": "Nov 29"},
+  {"name": "Crossroads-Refine City", "date": "Nov 29"},
+  {"name": "Gunner and Izzy Activities", "date": "Nov 29"},
+  {"name": "Kids Activities-", "date": "Nov 29"},
+  {"name": "Water House Plants", "date": "Nov 29"},
+  {"name": "Costa Rica", "date": "Nov 29"},
+  {"name": "Isabella Pictures", "date": "Nov 29"},
+  {"name": "Process Maids Invoices", "date": "Nov 29"},
+  {"name": "Rent - Oct", "date": "Nov 29"},
+  {"name": "Google Invoice", "date": "Nov 29"},
+  {"name": "Pay Mortgage", "date": "Nov 29"}
 ];
 
 
-const DATA_REFRESH_TIME = "2026-11-29T05:40:00-06:00";
+const DATA_REFRESH_TIME = "2026-11-30T05:20:00-06:00";
 
 // HOROSCOPE — Capricorn, pulled daily from CHANI (chani.com/signs/capricorn)
-const HOROSCOPE_DATE = "November 29, 2026";
-const HOROSCOPE_DATA = "Your routines could use a reset. It’s not always obvious in the moment, but even the tiniest habit can have a big impact on your life. So stop to reflect. Ask yourself how well (or how poorly) you’ve been taking care of yourself. And commit to doing better. You don’t have to make any huge changes. Just try to drink a little more water or get a little more sleep every day. As long as you’re consistent, you’ll see serious results.";
+const HOROSCOPE_DATE = "November 30, 2026";
+const HOROSCOPE_DATA = "Your public accomplishments are worth celebrating. But your inner work is just as important. So pause to reflect on the baggage you’ve been carrying around. What painful feelings or memories are you ready to release? What tools can you use to heal? Maybe journaling helps you process, or maybe talking with a friend or therapist feels more comforting. Block out time for whatever works. You can do this.";
 
 // BIORHYTHMS — computed client-side from birthdate (auto-updates daily)
 const BIRTHDATE = "1976-01-14";
@@ -615,7 +625,7 @@ const BIRTHDATE = "1976-01-14";
 // Re-pulled fresh from Pinterest by the morning task. Last full pull: 2026-09-10
 // ============================================================
 
-// Pins organized by Pinterest section. cold re-scraped 2026-11-26 (29 of 29 pins). cool re-scraped 2026-11-18 (84 of 85 pins).
+// Pins organized by Pinterest section. cold re-scraped 2026-11-30 (29 of 29 pins). cool re-scraped 2026-11-18 (84 of 85 pins).
 // The morning scheduled task re-scrapes the day's section and rewrites these arrays.
 const OUTFITS_BY_SECTION = {
   cold: [
@@ -636,6 +646,8 @@ const OUTFITS_BY_SECTION = {
     "https://i.pinimg.com/736x/3a/20/47/3a20476d004e6083c5e87e44e257c07d.jpg",
     "https://i.pinimg.com/736x/9c/44/52/9c44529abfbade9f85d39f6bc88f3a12.jpg",
     "https://i.pinimg.com/736x/aa/a8/86/aaa88624f5cbda646bbda9fbe94328f6.jpg",
+    "https://i.pinimg.com/736x/9e/ee/f7/9eeef7c42d2853e396b4481195b2a885.jpg",
+    "https://i.pinimg.com/736x/19/5e/04/195e0482b70564fb099aebec8c8f89fc.jpg",
     "https://i.pinimg.com/736x/83/71/e4/8371e4131b944e1b6c5e8e1aac190d0e.jpg",
     "https://i.pinimg.com/736x/6b/eb/ce/6bebce05bf335904b45e46c28d9926f1.jpg",
     "https://i.pinimg.com/736x/a1/e0/a1/a1e0a1ec6f41becfd7819cfa371e883c.jpg",
@@ -645,9 +657,7 @@ const OUTFITS_BY_SECTION = {
     "https://i.pinimg.com/736x/e5/e4/4a/e5e44a5cfc2abccca3dbb2c0ec3783f4.jpg",
     "https://i.pinimg.com/736x/82/4f/2d/824f2dee5108c50340db5f19038d94df.jpg",
     "https://i.pinimg.com/736x/07/31/b6/0731b6ff98f6d04a466e3fcddbc41696.jpg",
-    "https://i.pinimg.com/736x/1b/53/8a/1b538a1006a1da9517914d394b6c545f.jpg",
-    "https://i.pinimg.com/736x/9e/ee/f7/9eeef7c42d2853e396b4481195b2a885.jpg",
-    "https://i.pinimg.com/736x/19/5e/04/195e0482b70564fb099aebec8c8f89fc.jpg"
+    "https://i.pinimg.com/736x/1b/53/8a/1b538a1006a1da9517914d394b6c545f.jpg"
   ],
   cool: [
     "https://i.pinimg.com/736x/c9/a7/e9/c9a7e9ea684db4bfa1272e189d251b8b.jpg",
@@ -905,6 +915,8 @@ const ALL_OUTFITS = [
   "https://i.pinimg.com/736x/3a/20/47/3a20476d004e6083c5e87e44e257c07d.jpg",
   "https://i.pinimg.com/736x/9c/44/52/9c44529abfbade9f85d39f6bc88f3a12.jpg",
   "https://i.pinimg.com/736x/aa/a8/86/aaa88624f5cbda646bbda9fbe94328f6.jpg",
+  "https://i.pinimg.com/736x/9e/ee/f7/9eeef7c42d2853e396b4481195b2a885.jpg",
+  "https://i.pinimg.com/736x/19/5e/04/195e0482b70564fb099aebec8c8f89fc.jpg",
   "https://i.pinimg.com/736x/83/71/e4/8371e4131b944e1b6c5e8e1aac190d0e.jpg",
   "https://i.pinimg.com/736x/6b/eb/ce/6bebce05bf335904b45e46c28d9926f1.jpg",
   "https://i.pinimg.com/736x/a1/e0/a1/a1e0a1ec6f41becfd7819cfa371e883c.jpg",
@@ -915,8 +927,6 @@ const ALL_OUTFITS = [
   "https://i.pinimg.com/736x/82/4f/2d/824f2dee5108c50340db5f19038d94df.jpg",
   "https://i.pinimg.com/736x/07/31/b6/0731b6ff98f6d04a466e3fcddbc41696.jpg",
   "https://i.pinimg.com/736x/1b/53/8a/1b538a1006a1da9517914d394b6c545f.jpg",
-  "https://i.pinimg.com/736x/9e/ee/f7/9eeef7c42d2853e396b4481195b2a885.jpg",
-  "https://i.pinimg.com/736x/19/5e/04/195e0482b70564fb099aebec8c8f89fc.jpg",
   "https://i.pinimg.com/736x/c9/a7/e9/c9a7e9ea684db4bfa1272e189d251b8b.jpg",
   "https://i.pinimg.com/736x/d7/ba/01/d7ba0170398454fbfc05289ef9cf34b3.jpg",
   "https://i.pinimg.com/736x/74/c5/76/74c57688424b8d65b20358a418598d89.jpg",
