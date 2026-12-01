@@ -542,21 +542,22 @@
 // DATA — Updated by scheduled task each morning
 // ============================================================
 const CALENDAR_DATA = [
-  {"time": "All Day", "name": "Stay at Hampton Inn Wichita Northwest", "type": "allday", "detail": "10047 West 29th Street North, Wichita, KS 67205"},
-  {"time": "7:45 AM", "name": "Maids-Cleaning Red Star", "type": "meeting", "detail": ""},
-  {"time": "9:00 AM", "name": "Maids- Home", "type": "meeting", "detail": ""},
-  {"time": "10:00 AM", "name": "MOVPC Weekly Meeting", "type": "call", "detail": "Zoom"},
-  {"time": "1:30 PM", "name": "J&J Retail Partnership Call", "type": "call", "detail": "Microsoft Teams Meeting"},
-  {"time": "2:00 PM", "name": "Meeting with Dr. Jones", "type": "meeting", "detail": ""}
+  {"time": "8:00 AM", "name": "REMINDER: AMEX receipts / screenshots to Cindy", "type": "call", "detail": "Google Meet"},
+  {"time": "9:00 AM", "name": "Internal Status", "type": "call", "detail": "Zoom"},
+  {"time": "10:30 AM", "name": "ICEE 60 Media Kickoff", "type": "call", "detail": "Microsoft Teams Meeting"},
+  {"time": "11:30 AM", "name": "Shelby", "type": "meeting", "detail": ""},
+  {"time": "2:30 PM", "name": "Nails", "type": "meeting", "detail": ""},
+  {"time": "6:30 PM", "name": "The Power of Beliefs: How Strengthening Seven Core Beliefs Predicts Greater Success & A Better Life", "type": "call", "detail": "Zoom (ISACS Parent Series)"}
 ];
 
 const TASKS_TODAY = [
-  {"name": "Maids"},
-  {"name": "Nova refill carprofen"},
-  {"name": "Project Give"},
-  {"name": "St Paul's G Application"},
-  {"name": "Projections"},
-  {"name": "Raises"}
+  {"name": "Christmas Card"},
+  {"name": "Deposit Checks / Profit Tracking"},
+  {"name": "Status/ NB"},
+  {"name": "KSHB makegood"},
+  {"name": "Pick up bracelet"},
+  {"name": "Scotia Bank"},
+  {"name": "Hemingway Monthly Invoice"}
 ];
 
 const TASKS_OVERDUE = [
@@ -595,27 +596,19 @@ const TASKS_OVERDUE = [
   {"name": "Brazil Sporting Trip", "date": "Nov 27"},
   {"name": "RS Water Plants", "date": "Nov 27"},
   {"name": "Reconciliations", "date": "Nov 29"},
-  {"name": "CR Reimbursement", "date": "Nov 29"},
-  {"name": "Gunner Math Test", "date": "Nov 29"},
-  {"name": "Emily instrument", "date": "Nov 29"},
-  {"name": "Crossroads-Refine City", "date": "Nov 29"},
-  {"name": "Gunner and Izzy Activities", "date": "Nov 29"},
-  {"name": "Kids Activities-", "date": "Nov 29"},
   {"name": "Water House Plants", "date": "Nov 29"},
   {"name": "Costa Rica", "date": "Nov 29"},
   {"name": "Isabella Pictures", "date": "Nov 29"},
-  {"name": "Process Maids Invoices", "date": "Nov 29"},
-  {"name": "Rent - Oct", "date": "Nov 29"},
-  {"name": "Google Invoice", "date": "Nov 29"},
-  {"name": "Pay Mortgage", "date": "Nov 29"}
+  {"name": "Crossroads-Refine City", "date": "Nov 30"},
+  {"name": "St Paul's G Application", "date": "Nov 30"}
 ];
 
 
-const DATA_REFRESH_TIME = "2026-11-30T05:20:00-06:00";
+const DATA_REFRESH_TIME = "2026-12-01T05:50:00-06:00";
 
 // HOROSCOPE — Capricorn, pulled daily from CHANI (chani.com/signs/capricorn)
-const HOROSCOPE_DATE = "November 30, 2026";
-const HOROSCOPE_DATA = "Your public accomplishments are worth celebrating. But your inner work is just as important. So pause to reflect on the baggage you’ve been carrying around. What painful feelings or memories are you ready to release? What tools can you use to heal? Maybe journaling helps you process, or maybe talking with a friend or therapist feels more comforting. Block out time for whatever works. You can do this.";
+const HOROSCOPE_DATE = "December 1, 2026";
+const HOROSCOPE_DATA = "Time for a reset. Right now, you might be falling out of love with some of your old dreams. Maybe you’ve grown and changed in a different direction — that’s okay. You can adjust your plans accordingly. Whatever route you end up taking, trust that real friends will stick by your side. The people close to you want you to thrive. Step one is just being honest about what you want.";
 
 // BIORHYTHMS — computed client-side from birthdate (auto-updates daily)
 const BIRTHDATE = "1976-01-14";
@@ -625,7 +618,7 @@ const BIRTHDATE = "1976-01-14";
 // Re-pulled fresh from Pinterest by the morning task. Last full pull: 2026-09-10
 // ============================================================
 
-// Pins organized by Pinterest section. cold re-scraped 2026-11-30 (29 of 29 pins). cool re-scraped 2026-11-18 (84 of 85 pins).
+// Pins organized by Pinterest section. cold re-scraped 2026-11-30 (29 of 29 pins). cool re-scraped 2026-12-01 (84 of 85 pins).
 // The morning scheduled task re-scrapes the day's section and rewrites these arrays.
 const OUTFITS_BY_SECTION = {
   cold: [
