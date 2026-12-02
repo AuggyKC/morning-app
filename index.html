@@ -542,22 +542,22 @@
 // DATA — Updated by scheduled task each morning
 // ============================================================
 const CALENDAR_DATA = [
-  {"time": "8:00 AM", "name": "REMINDER: AMEX receipts / screenshots to Cindy", "type": "call", "detail": "Google Meet"},
-  {"time": "9:00 AM", "name": "Internal Status", "type": "call", "detail": "Zoom"},
-  {"time": "10:30 AM", "name": "ICEE 60 Media Kickoff", "type": "call", "detail": "Microsoft Teams Meeting"},
-  {"time": "11:30 AM", "name": "Shelby", "type": "meeting", "detail": ""},
-  {"time": "2:30 PM", "name": "Nails", "type": "meeting", "detail": ""},
-  {"time": "6:30 PM", "name": "The Power of Beliefs: How Strengthening Seven Core Beliefs Predicts Greater Success & A Better Life", "type": "call", "detail": "Zoom (ISACS Parent Series)"}
+  {"time": "All Day", "name": "Cindy WFH", "type": "allday", "detail": ""},
+  {"time": "All Day", "name": "Trash Day- Office", "type": "allday", "detail": ""},
+  {"time": "10:45 AM", "name": "Nova Groomer", "type": "meeting", "detail": ""},
+  {"time": "1:00 PM", "name": "Sporting KC/Kazoo OOH Discussion", "type": "call", "detail": "Zoom"}
 ];
 
 const TASKS_TODAY = [
-  {"name": "Christmas Card"},
-  {"name": "Deposit Checks / Profit Tracking"},
-  {"name": "Status/ NB"},
-  {"name": "KSHB makegood"},
+  {"name": "Kazoo AMEX/ Recon Sheets"},
+  {"name": "Vendor Invoices"},
+  {"name": "Checkbooks- Oct"},
+  {"name": "Christmas Gifts"},
   {"name": "Pick up bracelet"},
-  {"name": "Scotia Bank"},
-  {"name": "Hemingway Monthly Invoice"}
+  {"name": "Have Claude enter all AMEX receipts"},
+  {"name": "Projections"},
+  {"name": "Raises"},
+  {"name": "Pills"}
 ];
 
 const TASKS_OVERDUE = [
@@ -600,15 +600,17 @@ const TASKS_OVERDUE = [
   {"name": "Costa Rica", "date": "Nov 29"},
   {"name": "Isabella Pictures", "date": "Nov 29"},
   {"name": "Crossroads-Refine City", "date": "Nov 30"},
-  {"name": "St Paul's G Application", "date": "Nov 30"}
+  {"name": "St Paul's G Application", "date": "Nov 30"},
+  {"name": "Parties", "date": "Dec 1"},
+  {"name": "Hemingway Monthly Invoice", "date": "Dec 1"}
 ];
 
 
-const DATA_REFRESH_TIME = "2026-12-01T05:50:00-06:00";
+const DATA_REFRESH_TIME = "2026-12-02T05:15:00-06:00";
 
 // HOROSCOPE — Capricorn, pulled daily from CHANI (chani.com/signs/capricorn)
-const HOROSCOPE_DATE = "December 1, 2026";
-const HOROSCOPE_DATA = "Time for a reset. Right now, you might be falling out of love with some of your old dreams. Maybe you’ve grown and changed in a different direction — that’s okay. You can adjust your plans accordingly. Whatever route you end up taking, trust that real friends will stick by your side. The people close to you want you to thrive. Step one is just being honest about what you want.";
+const HOROSCOPE_DATE = "December 2, 2026";
+const HOROSCOPE_DATA = "Not getting caught up in the details? That’s easier said than done. Over the coming days, you might be tempted to map out your dream trip, class, or spiritual experience. But life doesn’t work that way. And growth comes from embracing the unknown, not planning for every possible outcome. So pull back. Create a very basic outline of your goals, and leave it at that. You can fill in the rest once you’ve lived a little more.";
 
 // BIORHYTHMS — computed client-side from birthdate (auto-updates daily)
 const BIRTHDATE = "1976-01-14";
@@ -739,6 +741,7 @@ const OUTFITS_BY_SECTION = {
     "https://i.pinimg.com/736x/8c/52/a6/8c52a65241f7c6dd29526d35d494b5f5.jpg"
   ],
   warm: [
+    "https://i.pinimg.com/736x/2a/bb/96/2abb9694cf7c39af69440c48f3a309ce.jpg",
     "https://i.pinimg.com/736x/46/1a/f8/461af8e31637827ab12cb34581314d54.jpg",
     "https://i.pinimg.com/736x/da/5c/aa/da5caa396dae8df74cd85cd4a11ba4f1.jpg",
     "https://i.pinimg.com/736x/4e/a1/1c/4ea11ca162a719d12771bb1c83e54b61.jpg",
@@ -1004,6 +1007,7 @@ const ALL_OUTFITS = [
   "https://i.pinimg.com/736x/9a/e7/4e/9ae74e6c33a00332309f8fbf7125a661.jpg",
   "https://i.pinimg.com/736x/6e/2e/98/6e2e98c62bd03cbf3eb21370bbbb2056.jpg",
   "https://i.pinimg.com/736x/8c/52/a6/8c52a65241f7c6dd29526d35d494b5f5.jpg",
+  "https://i.pinimg.com/736x/2a/bb/96/2abb9694cf7c39af69440c48f3a309ce.jpg",
   "https://i.pinimg.com/736x/46/1a/f8/461af8e31637827ab12cb34581314d54.jpg",
   "https://i.pinimg.com/736x/da/5c/aa/da5caa396dae8df74cd85cd4a11ba4f1.jpg",
   "https://i.pinimg.com/736x/4e/a1/1c/4ea11ca162a719d12771bb1c83e54b61.jpg",
