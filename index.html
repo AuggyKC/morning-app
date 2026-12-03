@@ -542,22 +542,19 @@
 // DATA — Updated by scheduled task each morning
 // ============================================================
 const CALENDAR_DATA = [
-  {"time": "All Day", "name": "Cindy WFH", "type": "allday", "detail": ""},
-  {"time": "All Day", "name": "Trash Day- Office", "type": "allday", "detail": ""},
-  {"time": "10:45 AM", "name": "Nova Groomer", "type": "meeting", "detail": ""},
-  {"time": "1:00 PM", "name": "Sporting KC/Kazoo OOH Discussion", "type": "call", "detail": "Zoom"}
+  {"time": "8:30 AM", "name": "touchbase", "type": "meeting", "detail": "with Ashlee"},
+  {"time": "2:40 PM", "name": "De Ochoa", "type": "meeting", "detail": ""},
+  {"time": "3:00 PM", "name": "Cindy / Cailey Monthly Touchbase", "type": "call", "detail": "Google Meet"},
+  {"time": "3:45 PM", "name": "REMINDER: Timesheets", "type": "meeting", "detail": ""}
 ];
 
 const TASKS_TODAY = [
-  {"name": "Kazoo AMEX/ Recon Sheets"},
-  {"name": "Vendor Invoices"},
-  {"name": "Checkbooks- Oct"},
-  {"name": "Christmas Gifts"},
-  {"name": "Pick up bracelet"},
-  {"name": "Have Claude enter all AMEX receipts"},
+  {"name": "Scotia Bank"},
+  {"name": "DART"},
   {"name": "Projections"},
-  {"name": "Raises"},
-  {"name": "Pills"}
+  {"name": "Ashlee Status"},
+  {"name": "Costa Rica"},
+  {"name": "Enter All Receipts"}
 ];
 
 const TASKS_OVERDUE = [
@@ -585,32 +582,21 @@ const TASKS_OVERDUE = [
   {"name": "Mouse poison", "date": "Nov 13"},
   {"name": "AI Marketing", "date": "Nov 13"},
   {"name": "Research New Phones", "date": "Nov 13"},
-  {"name": "Christmas To Dos", "date": "Nov 14"},
   {"name": "Pull down Shutterfly pics?", "date": "Nov 14"},
-  {"name": "Tulips", "date": "Nov 14"},
-  {"name": "Tours For Gunner", "date": "Nov 14"},
-  {"name": "Post social", "date": "Nov 14"},
-  {"name": "Menu", "date": "Nov 14"},
   {"name": "Ant Treatment", "date": "Nov 15"},
-  {"name": "ACH Approvals", "date": "Nov 20"},
-  {"name": "Brazil Sporting Trip", "date": "Nov 27"},
-  {"name": "RS Water Plants", "date": "Nov 27"},
-  {"name": "Reconciliations", "date": "Nov 29"},
-  {"name": "Water House Plants", "date": "Nov 29"},
-  {"name": "Costa Rica", "date": "Nov 29"},
-  {"name": "Isabella Pictures", "date": "Nov 29"},
-  {"name": "Crossroads-Refine City", "date": "Nov 30"},
-  {"name": "St Paul's G Application", "date": "Nov 30"},
-  {"name": "Parties", "date": "Dec 1"},
-  {"name": "Hemingway Monthly Invoice", "date": "Dec 1"}
+  {"name": "Kazoo AMEX/ Recon Sheets", "date": "Dec 2"},
+  {"name": "Reconciliations", "date": "Dec 2"},
+  {"name": "Checkbooks- Nov", "date": "Dec 2"},
+  {"name": "Christmas Gifts", "date": "Dec 2"},
+  {"name": "Isabella Pictures", "date": "Dec 2"}
 ];
 
 
-const DATA_REFRESH_TIME = "2026-12-02T05:15:00-06:00";
+const DATA_REFRESH_TIME = "2026-12-03T06:35:00-06:00";
 
 // HOROSCOPE — Capricorn, pulled daily from CHANI (chani.com/signs/capricorn)
-const HOROSCOPE_DATE = "December 2, 2026";
-const HOROSCOPE_DATA = "Not getting caught up in the details? That’s easier said than done. Over the coming days, you might be tempted to map out your dream trip, class, or spiritual experience. But life doesn’t work that way. And growth comes from embracing the unknown, not planning for every possible outcome. So pull back. Create a very basic outline of your goals, and leave it at that. You can fill in the rest once you’ve lived a little more.";
+const HOROSCOPE_DATE = "December 3, 2026";
+const HOROSCOPE_DATA = "Your friends want to hear about your hopes and dreams. So open up. Share that big idea in the group chat, or workshop it face to face. Your community will be honored that you let them in. And they might just help you take your vision from good to great. What are you waiting for?";
 
 // BIORHYTHMS — computed client-side from birthdate (auto-updates daily)
 const BIRTHDATE = "1976-01-14";
@@ -620,7 +606,7 @@ const BIRTHDATE = "1976-01-14";
 // Re-pulled fresh from Pinterest by the morning task. Last full pull: 2026-09-10
 // ============================================================
 
-// Pins organized by Pinterest section. cold re-scraped 2026-11-30 (29 of 29 pins). cool re-scraped 2026-12-01 (84 of 85 pins).
+// Pins organized by Pinterest section. cold re-scraped 2026-11-30 (29 of 29 pins). cool re-scraped 2026-12-03 (84 of 85 pins).
 // The morning scheduled task re-scrapes the day's section and rewrites these arrays.
 const OUTFITS_BY_SECTION = {
   cold: [
