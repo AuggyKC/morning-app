@@ -542,30 +542,26 @@
 // DATA — Updated by scheduled task each morning
 // ============================================================
 const CALENDAR_DATA = [
-  {"time": "All Day", "name": "Cindy WFH", "type": "allday", "detail": ""},
-  {"time": "All Day", "name": "Trash Day- Office", "type": "allday", "detail": ""},
-  {"time": "12:00 PM", "name": "Furniture Pick Up", "type": "meeting", "detail": "12:00–4:00 PM"}
+  {"time": "10:30 AM", "name": "Internal Sync - Maids Planning", "type": "meeting", "detail": "10:30–11:00 AM"},
+  {"time": "12:00 PM", "name": "Kazoo/LocaliQ - The Maids - Monthly Marketing Discussion", "type": "call", "detail": "Microsoft Teams · 12:00–12:30 PM"},
+  {"time": "1:30 PM", "name": "SKC/Kazoo - Bi-Weekly Touchbase", "type": "call", "detail": "Zoom · 1:30–1:45 PM"},
+  {"time": "3:45 PM", "name": "REMINDER: Timesheets", "type": "meeting", "detail": "3:45–4:00 PM"}
 ];
 
 const TASKS_TODAY = [
-  {"name": "Christmas Card"},
-  {"name": "Deposit Checks / Profit Tracking"},
-  {"name": "Checkbooks- Nov"},
-  {"name": "Pembroke App"},
+  {"name": "Reconciliations"},
+  {"name": "Spanish"},
+  {"name": "Snapfish"},
+  {"name": "Donations"},
+  {"name": "reimburse cindy alterra savings for CR trip"},
+  {"name": "new biz text"},
   {"name": "Enroll in MoCap"},
-  {"name": "Hemingway Rent"},
-  {"name": "Compare Adobe Subs and cancel"},
-  {"name": "Hair"},
-  {"name": "Sporting OOH"},
-  {"name": "Fav Things Party"},
-  {"name": "Christmas Gifts"},
   {"name": "Crossroads-Refine City"},
-  {"name": "Payables before 2027"},
-  {"name": "Pay CR Taxes"},
-  {"name": "Raises"},
-  {"name": "Pills"},
-  {"name": "Volunteering"},
-  {"name": "Isabella Pictures"}
+  {"name": "Pay Personal Property Taxes-"},
+  {"name": "Projections"},
+  {"name": "New business"},
+  {"name": "Enter All Receipts"},
+  {"name": "Rent - Nov"}
 ];
 
 const TASKS_OVERDUE = [
@@ -595,15 +591,23 @@ const TASKS_OVERDUE = [
   {"name": "Research New Phones", "date": "Nov 13"},
   {"name": "Pull down Shutterfly pics?", "date": "Nov 14"},
   {"name": "Ant Treatment", "date": "Nov 15"},
-  {"name": "Water House Plants", "date": "Dec 6"}
+  {"name": "Water House Plants", "date": "Dec 6"},
+  {"name": "Christmas Card", "date": "Dec 9"},
+  {"name": "Deposit Checks / Profit Tracking", "date": "Dec 9"},
+  {"name": "Checkbooks- Nov", "date": "Dec 9"},
+  {"name": "Pembroke App", "date": "Dec 9"},
+  {"name": "Sporting OOH", "date": "Dec 9"},
+  {"name": "Fav Things Party", "date": "Dec 9"},
+  {"name": "Christmas Gifts", "date": "Dec 9"},
+  {"name": "Raises", "date": "Dec 9"}
 ];
 
 
-const DATA_REFRESH_TIME = "2026-12-09T06:45:00-06:00";
+const DATA_REFRESH_TIME = "2026-12-10T06:45:00-06:00";
 
 // HOROSCOPE — Capricorn, pulled daily from CHANI (chani.com/signs/capricorn)
-const HOROSCOPE_DATE = "December 9, 2026";
-const HOROSCOPE_DATA = "Your social life might feel tense today. But friction can tell us important information. So pay attention to what makes you uncomfortable. Maybe it’s something you just found out about a friend, or maybe it’s a dynamic you’ve been dealing with for a while. If you’re willing and able to work through this, great. If not, that’s also fine. You’re allowed to let go of connections that have run their course.";
+const HOROSCOPE_DATE = "December 10, 2026";
+const HOROSCOPE_DATA = "A stable life starts with stable roots. And you’ve been tending to yours over the past few months. Maybe you’ve worked through a painful childhood memory. Or maybe you’ve set boundaries with your roommates. Be proud of yourself. You’re proving that it’s possible to heal from the past without getting stuck in it. Keep up the good work.";
 
 // BIORHYTHMS — computed client-side from birthdate (auto-updates daily)
 const BIRTHDATE = "1976-01-14";
@@ -613,7 +617,7 @@ const BIRTHDATE = "1976-01-14";
 // Re-pulled fresh from Pinterest by the morning task. Last full pull: 2026-09-10
 // ============================================================
 
-// Pins organized by Pinterest section. cold re-scraped 2026-11-30 (29 of 29 pins). cool re-scraped 2026-12-09 (84 of 85 pins). casual re-scraped 2026-12-06 (30 of 32 pins).
+// Pins organized by Pinterest section. cold re-scraped 2026-11-30 (29 of 29 pins). cool re-scraped 2026-12-10 (84 of 85 pins). casual re-scraped 2026-12-06 (30 of 32 pins).
 // The morning scheduled task re-scrapes the day's section and rewrites these arrays.
 const OUTFITS_BY_SECTION = {
   cold: [
