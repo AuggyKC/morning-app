@@ -542,26 +542,18 @@
 // DATA — Updated by scheduled task each morning
 // ============================================================
 const CALENDAR_DATA = [
-  {"time": "10:30 AM", "name": "Internal Sync - Maids Planning", "type": "meeting", "detail": "10:30–11:00 AM"},
-  {"time": "12:00 PM", "name": "Kazoo/LocaliQ - The Maids - Monthly Marketing Discussion", "type": "call", "detail": "Microsoft Teams · 12:00–12:30 PM"},
-  {"time": "1:30 PM", "name": "SKC/Kazoo - Bi-Weekly Touchbase", "type": "call", "detail": "Zoom · 1:30–1:45 PM"},
-  {"time": "3:45 PM", "name": "REMINDER: Timesheets", "type": "meeting", "detail": "3:45–4:00 PM"}
+  {"time": "8:30 AM", "name": "Friday Morning Meeting", "type": "call", "detail": "Zoom · 8:30–10:00 AM"},
+  {"time": "11:00 AM", "name": "Shelby", "type": "meeting", "detail": "Wellness Warehouse, 1400 W Ninth St · 11:00 AM–12:00 PM"}
 ];
 
 const TASKS_TODAY = [
-  {"name": "Reconciliations"},
-  {"name": "Spanish"},
-  {"name": "Snapfish"},
-  {"name": "Donations"},
-  {"name": "reimburse cindy alterra savings for CR trip"},
-  {"name": "new biz text"},
-  {"name": "Enroll in MoCap"},
-  {"name": "Crossroads-Refine City"},
-  {"name": "Pay Personal Property Taxes-"},
-  {"name": "Projections"},
-  {"name": "New business"},
-  {"name": "Enter All Receipts"},
-  {"name": "Rent - Nov"}
+  {"name": "Check attendance"},
+  {"name": "Lexy card"},
+  {"name": "Luxury Tax- CR"},
+  {"name": "Hemingway Tenants"},
+  {"name": "Meds"},
+  {"name": "Volunteering"},
+  {"name": "RS Water Plants"}
 ];
 
 const TASKS_OVERDUE = [
@@ -595,19 +587,26 @@ const TASKS_OVERDUE = [
   {"name": "Christmas Card", "date": "Dec 9"},
   {"name": "Deposit Checks / Profit Tracking", "date": "Dec 9"},
   {"name": "Checkbooks- Nov", "date": "Dec 9"},
+  {"name": "Madison Bday", "date": "Dec 9"},
   {"name": "Pembroke App", "date": "Dec 9"},
   {"name": "Sporting OOH", "date": "Dec 9"},
   {"name": "Fav Things Party", "date": "Dec 9"},
   {"name": "Christmas Gifts", "date": "Dec 9"},
-  {"name": "Raises", "date": "Dec 9"}
+  {"name": "Raises", "date": "Dec 9"},
+  {"name": "Snapfish", "date": "Dec 10"},
+  {"name": "reimburse cindy alterra savings for CR trip", "date": "Dec 10"},
+  {"name": "Pay Personal Property Taxes-", "date": "Dec 10"},
+  {"name": "Projections", "date": "Dec 10"},
+  {"name": "Pay Discover", "date": "Dec 10"},
+  {"name": "Rent - Nov", "date": "Dec 10"}
 ];
 
 
-const DATA_REFRESH_TIME = "2026-12-10T06:45:00-06:00";
+const DATA_REFRESH_TIME = "2026-12-11T12:07:00-06:00";
 
 // HOROSCOPE — Capricorn, pulled daily from CHANI (chani.com/signs/capricorn)
-const HOROSCOPE_DATE = "December 10, 2026";
-const HOROSCOPE_DATA = "A stable life starts with stable roots. And you’ve been tending to yours over the past few months. Maybe you’ve worked through a painful childhood memory. Or maybe you’ve set boundaries with your roommates. Be proud of yourself. You’re proving that it’s possible to heal from the past without getting stuck in it. Keep up the good work.";
+const HOROSCOPE_DATE = "December 11, 2026";
+const HOROSCOPE_DATA = "How do you get in your own way? Maybe you’re too hard on yourself, or maybe you run from conflict instead of facing it. Do some honest reflection. Journal, meditate, or talk things out with someone you trust. Then make a plan to unlearn these bad habits. It won’t happen overnight, but the sooner you start, the sooner you’ll make progress. You ready?";
 
 // BIORHYTHMS — computed client-side from birthdate (auto-updates daily)
 const BIRTHDATE = "1976-01-14";
