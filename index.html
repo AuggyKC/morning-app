@@ -542,18 +542,13 @@
 // DATA — Updated by scheduled task each morning
 // ============================================================
 const CALENDAR_DATA = [
-  {"time": "8:30 AM", "name": "Friday Morning Meeting", "type": "call", "detail": "Zoom · 8:30–10:00 AM"},
-  {"time": "11:00 AM", "name": "Shelby", "type": "meeting", "detail": "Wellness Warehouse, 1400 W Ninth St · 11:00 AM–12:00 PM"}
+  {"time": "4:30 PM", "name": "K-State Graduation Party for Alexys", "type": "meeting", "detail": "2121 Ivy Dr, Manhattan, KS 66502 · 4:30–6:30 PM"}
 ];
 
 const TASKS_TODAY = [
-  {"name": "Check attendance"},
-  {"name": "Lexy card"},
-  {"name": "Luxury Tax- CR"},
-  {"name": "Hemingway Tenants"},
-  {"name": "Meds"},
-  {"name": "Volunteering"},
-  {"name": "RS Water Plants"}
+  {"name": "Legos"},
+  {"name": "Target Run"},
+  {"name": "Post social"}
 ];
 
 const TASKS_OVERDUE = [
@@ -584,29 +579,31 @@ const TASKS_OVERDUE = [
   {"name": "Pull down Shutterfly pics?", "date": "Nov 14"},
   {"name": "Ant Treatment", "date": "Nov 15"},
   {"name": "Water House Plants", "date": "Dec 6"},
-  {"name": "Christmas Card", "date": "Dec 9"},
   {"name": "Deposit Checks / Profit Tracking", "date": "Dec 9"},
   {"name": "Checkbooks- Nov", "date": "Dec 9"},
-  {"name": "Madison Bday", "date": "Dec 9"},
   {"name": "Pembroke App", "date": "Dec 9"},
   {"name": "Sporting OOH", "date": "Dec 9"},
   {"name": "Fav Things Party", "date": "Dec 9"},
-  {"name": "Christmas Gifts", "date": "Dec 9"},
   {"name": "Raises", "date": "Dec 9"},
-  {"name": "Snapfish", "date": "Dec 10"},
   {"name": "reimburse cindy alterra savings for CR trip", "date": "Dec 10"},
   {"name": "Pay Personal Property Taxes-", "date": "Dec 10"},
   {"name": "Projections", "date": "Dec 10"},
-  {"name": "Pay Discover", "date": "Dec 10"},
-  {"name": "Rent - Nov", "date": "Dec 10"}
+  {"name": "Rent - Nov", "date": "Dec 10"},
+  {"name": "Snapfish", "date": "Dec 11"},
+  {"name": "Christmas Gifts", "date": "Dec 11"},
+  {"name": "Luxury Tax- CR", "date": "Dec 11"},
+  {"name": "Hemingway Tenants", "date": "Dec 11"},
+  {"name": "Meds", "date": "Dec 11"},
+  {"name": "Pay Discover", "date": "Dec 11"},
+  {"name": "Volunteering", "date": "Dec 11"}
 ];
 
 
-const DATA_REFRESH_TIME = "2026-12-11T12:07:00-06:00";
+const DATA_REFRESH_TIME = "2026-12-12T07:37:00-06:00";
 
 // HOROSCOPE — Capricorn, pulled daily from CHANI (chani.com/signs/capricorn)
-const HOROSCOPE_DATE = "December 11, 2026";
-const HOROSCOPE_DATA = "How do you get in your own way? Maybe you’re too hard on yourself, or maybe you run from conflict instead of facing it. Do some honest reflection. Journal, meditate, or talk things out with someone you trust. Then make a plan to unlearn these bad habits. It won’t happen overnight, but the sooner you start, the sooner you’ll make progress. You ready?";
+const HOROSCOPE_DATE = "December 12, 2026";
+const HOROSCOPE_DATA = "Hey, social butterfly. It’s a good day to mingle. So ask your friends out to dinner, or drop by that organizing meeting. And if you’d rather stay in, call a friend to catch up. Connection is everything right now, and the deeper you go with your people, the closer you’ll get. What are you waiting for?";
 
 // BIORHYTHMS — computed client-side from birthdate (auto-updates daily)
 const BIRTHDATE = "1976-01-14";
@@ -856,6 +853,8 @@ const OUTFITS_BY_SECTION = {
     "https://i.pinimg.com/736x/69/d4/f3/69d4f3488d975b592e4321c55d730ed5.jpg"
   ],
   casual: [
+    "https://i.pinimg.com/736x/3d/14/f7/3d14f75f7a149bf470ba2177479a18a1.jpg",
+    "https://i.pinimg.com/736x/65/6c/1f/656c1f09e7e578fea1aac6cf0c9aecfe.jpg",
     "https://i.pinimg.com/736x/90/61/32/906132e405265d9f84af207457475c8a.jpg",
     "https://i.pinimg.com/736x/f5/97/16/f597169ec00d6cd7cb6e73372cd97031.jpg",
     "https://i.pinimg.com/736x/53/9f/89/539f89d6355fec0f848eeff4e10d3694.jpg",
@@ -1118,6 +1117,8 @@ const ALL_OUTFITS = [
   "https://i.pinimg.com/736x/64/47/e1/6447e14d545a6b927c2b9132712714e7.jpg",
   "https://i.pinimg.com/736x/3f/fe/aa/3ffeaa718fc1ad06091ecee1238cdeb0.jpg",
   "https://i.pinimg.com/736x/69/d4/f3/69d4f3488d975b592e4321c55d730ed5.jpg",
+  "https://i.pinimg.com/736x/3d/14/f7/3d14f75f7a149bf470ba2177479a18a1.jpg",
+  "https://i.pinimg.com/736x/65/6c/1f/656c1f09e7e578fea1aac6cf0c9aecfe.jpg",
   "https://i.pinimg.com/736x/90/61/32/906132e405265d9f84af207457475c8a.jpg",
   "https://i.pinimg.com/736x/f5/97/16/f597169ec00d6cd7cb6e73372cd97031.jpg",
   "https://i.pinimg.com/736x/53/9f/89/539f89d6355fec0f848eeff4e10d3694.jpg",
