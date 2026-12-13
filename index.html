@@ -542,13 +542,16 @@
 // DATA — Updated by scheduled task each morning
 // ============================================================
 const CALENDAR_DATA = [
-  {"time": "4:30 PM", "name": "K-State Graduation Party for Alexys", "type": "meeting", "detail": "2121 Ivy Dr, Manhattan, KS 66502 · 4:30–6:30 PM"}
+  {"time": "1:05 PM", "name": "Photos with Santa | Town Center at Jordan Photography", "type": "meeting", "detail": "4872 W 119th St, Leawood, KS · 1:05–1:10 PM"},
+  {"time": "4:00 PM", "name": "Nutcracker @ 5:30", "type": "meeting", "detail": "Seth and Ashlee's Schedule · 4:00–8:00 PM"}
 ];
 
 const TASKS_TODAY = [
-  {"name": "Legos"},
-  {"name": "Target Run"},
-  {"name": "Post social"}
+  {"name": "Gymnastics"},
+  {"name": "Make Cookies- St. Pauls"},
+  {"name": "Tulips"},
+  {"name": "Gunner and Izzy Activities"},
+  {"name": "Kids Activities-"}
 ];
 
 const TASKS_OVERDUE = [
@@ -595,15 +598,18 @@ const TASKS_OVERDUE = [
   {"name": "Hemingway Tenants", "date": "Dec 11"},
   {"name": "Meds", "date": "Dec 11"},
   {"name": "Pay Discover", "date": "Dec 11"},
-  {"name": "Volunteering", "date": "Dec 11"}
+  {"name": "Volunteering", "date": "Dec 11"},
+  {"name": "Legos", "date": "Dec 12"},
+  {"name": "Target Run", "date": "Dec 12"},
+  {"name": "Post social", "date": "Dec 12"}
 ];
 
 
-const DATA_REFRESH_TIME = "2026-12-12T07:37:00-06:00";
+const DATA_REFRESH_TIME = "2026-12-13T05:20:00-06:00";
 
 // HOROSCOPE — Capricorn, pulled daily from CHANI (chani.com/signs/capricorn)
-const HOROSCOPE_DATE = "December 12, 2026";
-const HOROSCOPE_DATA = "Hey, social butterfly. It’s a good day to mingle. So ask your friends out to dinner, or drop by that organizing meeting. And if you’d rather stay in, call a friend to catch up. Connection is everything right now, and the deeper you go with your people, the closer you’ll get. What are you waiting for?";
+const HOROSCOPE_DATE = "December 13, 2026";
+const HOROSCOPE_DATA = "Your collaborations have been thriving lately. Maybe you’ve made major progress on a shared project. Or maybe you finally got that loan you needed. Stop to celebrate. Reflect on the strategies that have gotten you this far. And figure out what still needs some fine-tuning. If you’re running into any issues splitting your resources or responsibilities, the coming months will help you sort them out. You just have to stay focused and honest.";
 
 // BIORHYTHMS — computed client-side from birthdate (auto-updates daily)
 const BIRTHDATE = "1976-01-14";
@@ -853,6 +859,9 @@ const OUTFITS_BY_SECTION = {
     "https://i.pinimg.com/736x/69/d4/f3/69d4f3488d975b592e4321c55d730ed5.jpg"
   ],
   casual: [
+    "https://i.pinimg.com/736x/e1/f9/7f/e1f97f727a13ab06aeed3d7292622e4a.jpg",
+    "https://i.pinimg.com/736x/c8/ca/fd/c8cafd2858a7003467ba9395d82729bf.jpg",
+    "https://i.pinimg.com/736x/ef/a5/de/efa5de1f30d271e670a78bb03b5b7feb.jpg",
     "https://i.pinimg.com/736x/3d/14/f7/3d14f75f7a149bf470ba2177479a18a1.jpg",
     "https://i.pinimg.com/736x/65/6c/1f/656c1f09e7e578fea1aac6cf0c9aecfe.jpg",
     "https://i.pinimg.com/736x/90/61/32/906132e405265d9f84af207457475c8a.jpg",
@@ -1117,6 +1126,9 @@ const ALL_OUTFITS = [
   "https://i.pinimg.com/736x/64/47/e1/6447e14d545a6b927c2b9132712714e7.jpg",
   "https://i.pinimg.com/736x/3f/fe/aa/3ffeaa718fc1ad06091ecee1238cdeb0.jpg",
   "https://i.pinimg.com/736x/69/d4/f3/69d4f3488d975b592e4321c55d730ed5.jpg",
+  "https://i.pinimg.com/736x/e1/f9/7f/e1f97f727a13ab06aeed3d7292622e4a.jpg",
+  "https://i.pinimg.com/736x/c8/ca/fd/c8cafd2858a7003467ba9395d82729bf.jpg",
+  "https://i.pinimg.com/736x/ef/a5/de/efa5de1f30d271e670a78bb03b5b7feb.jpg",
   "https://i.pinimg.com/736x/3d/14/f7/3d14f75f7a149bf470ba2177479a18a1.jpg",
   "https://i.pinimg.com/736x/65/6c/1f/656c1f09e7e578fea1aac6cf0c9aecfe.jpg",
   "https://i.pinimg.com/736x/90/61/32/906132e405265d9f84af207457475c8a.jpg",
