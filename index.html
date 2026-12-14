@@ -542,16 +542,22 @@
 // DATA — Updated by scheduled task each morning
 // ============================================================
 const CALENDAR_DATA = [
-  {"time": "1:05 PM", "name": "Photos with Santa | Town Center at Jordan Photography", "type": "meeting", "detail": "4872 W 119th St, Leawood, KS · 1:05–1:10 PM"},
-  {"time": "4:00 PM", "name": "Nutcracker @ 5:30", "type": "meeting", "detail": "Seth and Ashlee's Schedule · 4:00–8:00 PM"}
+  {"time": "All Day", "name": "Glass Pickup", "type": "allday", "detail": ""},
+  {"time": "7:45 AM", "name": "Maids-Cleaning Red Star", "type": "meeting", "detail": "7:45–9:45 AM"},
+  {"time": "9:00 AM", "name": "Maids- Home", "type": "meeting", "detail": "9:00–11:00 AM"},
+  {"time": "10:00 AM", "name": "New-MOVPC Weekly Meeting", "type": "call", "detail": "Zoom · 10:00–11:00 AM"},
+  {"time": "11:00 AM", "name": "Weekly Catch-Up", "type": "call", "detail": "Zoom w/ Jason Bowden (Nolet) · 11:00–11:45 AM"},
+  {"time": "11:00 AM", "name": "HOLD NBP Luncheon @ Trezo Mare", "type": "meeting", "detail": "Trezo Mare · 11:00 AM–2:00 PM"},
+  {"time": "1:30 PM", "name": "J&J Retail Partnership Call", "type": "call", "detail": "Microsoft Teams · 1:30–2:15 PM"}
 ];
 
 const TASKS_TODAY = [
-  {"name": "Gymnastics"},
-  {"name": "Make Cookies- St. Pauls"},
-  {"name": "Tulips"},
-  {"name": "Gunner and Izzy Activities"},
-  {"name": "Kids Activities-"}
+  {"name": "Hemingway Rent"},
+  {"name": "American Legion Refund"},
+  {"name": "Crossroads-Refine City"},
+  {"name": "St Paul's G Application"},
+  {"name": "DART"},
+  {"name": "Solar Performance"}
 ];
 
 const TASKS_OVERDUE = [
@@ -575,13 +581,11 @@ const TASKS_OVERDUE = [
   {"name": "ALCON CARD", "date": "Sep 13"},
   {"name": "Oil Treatment", "date": "Sep 26"},
   {"name": "Apple Arcade games", "date": "Sep 26"},
-  {"name": "Heirloom", "date": "Oct 11"},
   {"name": "Mouse poison", "date": "Nov 13"},
   {"name": "AI Marketing", "date": "Nov 13"},
   {"name": "Research New Phones", "date": "Nov 13"},
   {"name": "Pull down Shutterfly pics?", "date": "Nov 14"},
   {"name": "Ant Treatment", "date": "Nov 15"},
-  {"name": "Water House Plants", "date": "Dec 6"},
   {"name": "Deposit Checks / Profit Tracking", "date": "Dec 9"},
   {"name": "Checkbooks- Nov", "date": "Dec 9"},
   {"name": "Pembroke App", "date": "Dec 9"},
@@ -596,20 +600,22 @@ const TASKS_OVERDUE = [
   {"name": "Christmas Gifts", "date": "Dec 11"},
   {"name": "Luxury Tax- CR", "date": "Dec 11"},
   {"name": "Hemingway Tenants", "date": "Dec 11"},
-  {"name": "Meds", "date": "Dec 11"},
   {"name": "Pay Discover", "date": "Dec 11"},
   {"name": "Volunteering", "date": "Dec 11"},
   {"name": "Legos", "date": "Dec 12"},
-  {"name": "Target Run", "date": "Dec 12"},
-  {"name": "Post social", "date": "Dec 12"}
+  {"name": "Post social", "date": "Dec 12"},
+  {"name": "Gymnastics", "date": "Dec 13"},
+  {"name": "Gunner and Izzy Activities", "date": "Dec 13"},
+  {"name": "Kids Activities-", "date": "Dec 13"},
+  {"name": "Water House Plants", "date": "Dec 13"}
 ];
 
 
-const DATA_REFRESH_TIME = "2026-12-13T05:20:00-06:00";
+const DATA_REFRESH_TIME = "2026-12-14T05:30:00-06:00";
 
 // HOROSCOPE — Capricorn, pulled daily from CHANI (chani.com/signs/capricorn)
-const HOROSCOPE_DATE = "December 13, 2026";
-const HOROSCOPE_DATA = "Your collaborations have been thriving lately. Maybe you’ve made major progress on a shared project. Or maybe you finally got that loan you needed. Stop to celebrate. Reflect on the strategies that have gotten you this far. And figure out what still needs some fine-tuning. If you’re running into any issues splitting your resources or responsibilities, the coming months will help you sort them out. You just have to stay focused and honest.";
+const HOROSCOPE_DATE = "December 14, 2026";
+const HOROSCOPE_DATA = "What does home mean to you? That’s a loaded question, and one that’s been up in the air for months. Things might have felt murky around your family dynamics, your living situation, or your roots. But today brings clarity and motivation. Put them to good use. Declutter your closet, set a boundary with your roommate, or start deconstructing a toxic childhood pattern. You don’t have to solve every problem at once. Just make one move in the right direction, and then another.";
 
 // BIORHYTHMS — computed client-side from birthdate (auto-updates daily)
 const BIRTHDATE = "1976-01-14";
@@ -619,10 +625,11 @@ const BIRTHDATE = "1976-01-14";
 // Re-pulled fresh from Pinterest by the morning task. Last full pull: 2026-09-10
 // ============================================================
 
-// Pins organized by Pinterest section. cold re-scraped 2026-11-30 (29 of 29 pins). cool re-scraped 2026-12-10 (84 of 85 pins). casual re-scraped 2026-12-06 (30 of 32 pins).
+// Pins organized by Pinterest section. cold re-scraped 2026-12-14 (30 of 30 pins). cool re-scraped 2026-12-10 (84 of 85 pins). casual re-scraped 2026-12-06 (30 of 32 pins).
 // The morning scheduled task re-scrapes the day's section and rewrites these arrays.
 const OUTFITS_BY_SECTION = {
   cold: [
+    "https://i.pinimg.com/736x/68/ce/7b/68ce7b07f1073b1809e896b26d54aeeb.jpg",
     "https://i.pinimg.com/736x/aa/c5/1d/aac51d55e966d3ce1019ef047c22bbea.jpg",
     "https://i.pinimg.com/736x/99/03/a8/9903a8f7dbf139177dd62f5e48907cf3.jpg",
     "https://i.pinimg.com/736x/2e/ff/d0/2effd04d70de20825479cd8a9ff13c6d.jpg",
@@ -898,6 +905,7 @@ const OUTFITS_BY_SECTION = {
 };
 
 const ALL_OUTFITS = [
+  "https://i.pinimg.com/736x/68/ce/7b/68ce7b07f1073b1809e896b26d54aeeb.jpg",
   "https://i.pinimg.com/736x/aa/c5/1d/aac51d55e966d3ce1019ef047c22bbea.jpg",
   "https://i.pinimg.com/736x/99/03/a8/9903a8f7dbf139177dd62f5e48907cf3.jpg",
   "https://i.pinimg.com/736x/2e/ff/d0/2effd04d70de20825479cd8a9ff13c6d.jpg",
