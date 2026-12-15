@@ -542,22 +542,18 @@
 // DATA — Updated by scheduled task each morning
 // ============================================================
 const CALENDAR_DATA = [
-  {"time": "All Day", "name": "Glass Pickup", "type": "allday", "detail": ""},
-  {"time": "7:45 AM", "name": "Maids-Cleaning Red Star", "type": "meeting", "detail": "7:45–9:45 AM"},
-  {"time": "9:00 AM", "name": "Maids- Home", "type": "meeting", "detail": "9:00–11:00 AM"},
-  {"time": "10:00 AM", "name": "New-MOVPC Weekly Meeting", "type": "call", "detail": "Zoom · 10:00–11:00 AM"},
-  {"time": "11:00 AM", "name": "Weekly Catch-Up", "type": "call", "detail": "Zoom w/ Jason Bowden (Nolet) · 11:00–11:45 AM"},
-  {"time": "11:00 AM", "name": "HOLD NBP Luncheon @ Trezo Mare", "type": "meeting", "detail": "Trezo Mare · 11:00 AM–2:00 PM"},
-  {"time": "1:30 PM", "name": "J&J Retail Partnership Call", "type": "call", "detail": "Microsoft Teams · 1:30–2:15 PM"}
+  {"time": "All Day", "name": "Grandpa Augustine Anniversary", "type": "allday", "detail": "1986"},
+  {"time": "9:00 AM", "name": "Internal Status", "type": "call", "detail": "Zoom · 9:00–9:30 AM"},
+  {"time": "9:30 AM", "name": "Maids Internal Sync", "type": "call", "detail": "Zoom w/ Stephanie & Alyah · 9:30–10:00 AM"},
+  {"time": "11:30 AM", "name": "Shelby", "type": "meeting", "detail": "11:30 AM–12:30 PM"},
+  {"time": "6:00 PM", "name": "Favorite Things Party", "type": "meeting", "detail": "6:00–9:00 PM"}
 ];
 
 const TASKS_TODAY = [
-  {"name": "Hemingway Rent"},
-  {"name": "American Legion Refund"},
-  {"name": "Crossroads-Refine City"},
-  {"name": "St Paul's G Application"},
-  {"name": "DART"},
-  {"name": "Solar Performance"}
+  {"name": "Vendor Invoices"},
+  {"name": "status plan"},
+  {"name": "Tree/ Contractor of Neighbor"},
+  {"name": "Put Out Dumpster"}
 ];
 
 const TASKS_OVERDUE = [
@@ -588,34 +584,26 @@ const TASKS_OVERDUE = [
   {"name": "Ant Treatment", "date": "Nov 15"},
   {"name": "Deposit Checks / Profit Tracking", "date": "Dec 9"},
   {"name": "Checkbooks- Nov", "date": "Dec 9"},
-  {"name": "Pembroke App", "date": "Dec 9"},
-  {"name": "Sporting OOH", "date": "Dec 9"},
-  {"name": "Fav Things Party", "date": "Dec 9"},
-  {"name": "Raises", "date": "Dec 9"},
   {"name": "reimburse cindy alterra savings for CR trip", "date": "Dec 10"},
   {"name": "Pay Personal Property Taxes-", "date": "Dec 10"},
   {"name": "Projections", "date": "Dec 10"},
-  {"name": "Rent - Nov", "date": "Dec 10"},
-  {"name": "Snapfish", "date": "Dec 11"},
   {"name": "Christmas Gifts", "date": "Dec 11"},
   {"name": "Luxury Tax- CR", "date": "Dec 11"},
-  {"name": "Hemingway Tenants", "date": "Dec 11"},
-  {"name": "Pay Discover", "date": "Dec 11"},
   {"name": "Volunteering", "date": "Dec 11"},
   {"name": "Legos", "date": "Dec 12"},
   {"name": "Post social", "date": "Dec 12"},
   {"name": "Gymnastics", "date": "Dec 13"},
   {"name": "Gunner and Izzy Activities", "date": "Dec 13"},
   {"name": "Kids Activities-", "date": "Dec 13"},
-  {"name": "Water House Plants", "date": "Dec 13"}
+  {"name": "Raises", "date": "Dec 14"}
 ];
 
 
-const DATA_REFRESH_TIME = "2026-12-14T05:30:00-06:00";
+const DATA_REFRESH_TIME = "2026-12-15T05:20:00-06:00";
 
 // HOROSCOPE — Capricorn, pulled daily from CHANI (chani.com/signs/capricorn)
-const HOROSCOPE_DATE = "December 14, 2026";
-const HOROSCOPE_DATA = "What does home mean to you? That’s a loaded question, and one that’s been up in the air for months. Things might have felt murky around your family dynamics, your living situation, or your roots. But today brings clarity and motivation. Put them to good use. Declutter your closet, set a boundary with your roommate, or start deconstructing a toxic childhood pattern. You don’t have to solve every problem at once. Just make one move in the right direction, and then another.";
+const HOROSCOPE_DATE = "December 15, 2026";
+const HOROSCOPE_DATA = "Go deep with your friends. Your social life has been under construction for the past few months, but you’re finally ready to reconnect with your people. So make time for them today. Discuss a taboo topic over lunch, or spill a secret in the group chat. True, vulnerability can be scary. But it’s what brings you closer together. Dive in.";
 
 // BIORHYTHMS — computed client-side from birthdate (auto-updates daily)
 const BIRTHDATE = "1976-01-14";
@@ -625,7 +613,7 @@ const BIRTHDATE = "1976-01-14";
 // Re-pulled fresh from Pinterest by the morning task. Last full pull: 2026-09-10
 // ============================================================
 
-// Pins organized by Pinterest section. cold re-scraped 2026-12-14 (30 of 30 pins). cool re-scraped 2026-12-10 (84 of 85 pins). casual re-scraped 2026-12-06 (30 of 32 pins).
+// Pins organized by Pinterest section. cold re-scraped 2026-12-15 (30 of 30 pins). cool re-scraped 2026-12-10 (84 of 85 pins). casual re-scraped 2026-12-06 (30 of 32 pins).
 // The morning scheduled task re-scrapes the day's section and rewrites these arrays.
 const OUTFITS_BY_SECTION = {
   cold: [
