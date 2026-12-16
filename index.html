@@ -542,18 +542,24 @@
 // DATA — Updated by scheduled task each morning
 // ============================================================
 const CALENDAR_DATA = [
-  {"time": "All Day", "name": "Grandpa Augustine Anniversary", "type": "allday", "detail": "1986"},
-  {"time": "9:00 AM", "name": "Internal Status", "type": "call", "detail": "Zoom · 9:00–9:30 AM"},
-  {"time": "9:30 AM", "name": "Maids Internal Sync", "type": "call", "detail": "Zoom w/ Stephanie & Alyah · 9:30–10:00 AM"},
-  {"time": "11:30 AM", "name": "Shelby", "type": "meeting", "detail": "11:30 AM–12:30 PM"},
-  {"time": "6:00 PM", "name": "Favorite Things Party", "type": "meeting", "detail": "6:00–9:00 PM"}
+  {"time": "All Day", "name": "Trash Day- Office", "type": "allday", "detail": ""},
+  {"time": "All Day", "name": "Cindy WFH", "type": "allday", "detail": ""},
+  {"time": "8:00 AM", "name": "MINI Service Drop-off (loaner) – brake fluid + EV check", "type": "meeting", "detail": "MINI of Shawnee Mission, Merriam · 8:00–8:30 AM"},
+  {"time": "9:00 AM", "name": "Hold- Touchbase", "type": "call", "detail": "Google Meet w/ Ashlee · 9:00–9:30 AM"},
+  {"time": "1:00 PM", "name": "Maids Internal Sync", "type": "call", "detail": "Zoom w/ Stephanie & Alyah · 1:00–1:30 PM"},
+  {"time": "2:00 PM", "name": "High-level Look at CSD Credit Union Media for 2027", "type": "call", "detail": "Google Meet w/ Greg Manis · 2:00–2:30 PM"}
 ];
 
 const TASKS_TODAY = [
-  {"name": "Vendor Invoices"},
-  {"name": "status plan"},
-  {"name": "Tree/ Contractor of Neighbor"},
-  {"name": "Put Out Dumpster"}
+  {"name": "Pembroke App"},
+  {"name": "Make Cookies- St. Pauls"},
+  {"name": "Hemingway email to Patsy"},
+  {"name": "Tours For Gunner"},
+  {"name": "Post social"},
+  {"name": "Pay CR Taxes"},
+  {"name": "Pills"},
+  {"name": "Volunteering"},
+  {"name": "Isabella Pictures"}
 ];
 
 const TASKS_OVERDUE = [
@@ -582,28 +588,21 @@ const TASKS_OVERDUE = [
   {"name": "Research New Phones", "date": "Nov 13"},
   {"name": "Pull down Shutterfly pics?", "date": "Nov 14"},
   {"name": "Ant Treatment", "date": "Nov 15"},
-  {"name": "Deposit Checks / Profit Tracking", "date": "Dec 9"},
-  {"name": "Checkbooks- Nov", "date": "Dec 9"},
   {"name": "reimburse cindy alterra savings for CR trip", "date": "Dec 10"},
-  {"name": "Pay Personal Property Taxes-", "date": "Dec 10"},
-  {"name": "Projections", "date": "Dec 10"},
-  {"name": "Christmas Gifts", "date": "Dec 11"},
   {"name": "Luxury Tax- CR", "date": "Dec 11"},
-  {"name": "Volunteering", "date": "Dec 11"},
   {"name": "Legos", "date": "Dec 12"},
-  {"name": "Post social", "date": "Dec 12"},
   {"name": "Gymnastics", "date": "Dec 13"},
   {"name": "Gunner and Izzy Activities", "date": "Dec 13"},
   {"name": "Kids Activities-", "date": "Dec 13"},
-  {"name": "Raises", "date": "Dec 14"}
+  {"name": "Raises", "date": "Dec 15"}
 ];
 
 
-const DATA_REFRESH_TIME = "2026-12-15T05:20:00-06:00";
+const DATA_REFRESH_TIME = "2026-12-16T05:25:00-06:00";
 
 // HOROSCOPE — Capricorn, pulled daily from CHANI (chani.com/signs/capricorn)
-const HOROSCOPE_DATE = "December 15, 2026";
-const HOROSCOPE_DATA = "Go deep with your friends. Your social life has been under construction for the past few months, but you’re finally ready to reconnect with your people. So make time for them today. Discuss a taboo topic over lunch, or spill a secret in the group chat. True, vulnerability can be scary. But it’s what brings you closer together. Dive in.";
+const HOROSCOPE_DATE = "December 16, 2026";
+const HOROSCOPE_DATA = "It’s adventure time. Over the past few weeks, you’ve been eager to bust out of your comfort zone. But with so many exciting paths to take, it can be hard to choose just one. Challenge yourself to do it anyway. Pick a research topic, course of study, or spiritual practice that excites you and double down. You have such a strong hunger for knowledge right now — don’t let it go to waste.";
 
 // BIORHYTHMS — computed client-side from birthdate (auto-updates daily)
 const BIRTHDATE = "1976-01-14";
@@ -613,7 +612,7 @@ const BIRTHDATE = "1976-01-14";
 // Re-pulled fresh from Pinterest by the morning task. Last full pull: 2026-09-10
 // ============================================================
 
-// Pins organized by Pinterest section. cold re-scraped 2026-12-15 (30 of 30 pins). cool re-scraped 2026-12-10 (84 of 85 pins). casual re-scraped 2026-12-06 (30 of 32 pins).
+// Pins organized by Pinterest section. cold re-scraped 2026-12-16 (30 of 30 pins). cool re-scraped 2026-12-10 (84 of 85 pins). casual re-scraped 2026-12-06 (30 of 32 pins).
 // The morning scheduled task re-scrapes the day's section and rewrites these arrays.
 const OUTFITS_BY_SECTION = {
   cold: [
