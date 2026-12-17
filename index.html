@@ -542,24 +542,24 @@
 // DATA — Updated by scheduled task each morning
 // ============================================================
 const CALENDAR_DATA = [
-  {"time": "All Day", "name": "Trash Day- Office", "type": "allday", "detail": ""},
-  {"time": "All Day", "name": "Cindy WFH", "type": "allday", "detail": ""},
-  {"time": "8:00 AM", "name": "MINI Service Drop-off (loaner) – brake fluid + EV check", "type": "meeting", "detail": "MINI of Shawnee Mission, Merriam · 8:00–8:30 AM"},
-  {"time": "9:00 AM", "name": "Hold- Touchbase", "type": "call", "detail": "Google Meet w/ Ashlee · 9:00–9:30 AM"},
-  {"time": "1:00 PM", "name": "Maids Internal Sync", "type": "call", "detail": "Zoom w/ Stephanie & Alyah · 1:00–1:30 PM"},
-  {"time": "2:00 PM", "name": "High-level Look at CSD Credit Union Media for 2027", "type": "call", "detail": "Google Meet w/ Greg Manis · 2:00–2:30 PM"}
+  {"time": "All Day", "name": "Gunter Pest Control", "type": "allday", "detail": ""},
+  {"time": "8:30 AM", "name": "touchbase", "type": "meeting", "detail": "w/ Ashlee · 8:30–9:00 AM"},
+  {"time": "10:00 AM", "name": "Tina", "type": "meeting", "detail": "10:00–11:00 AM"},
+  {"time": "12:00 PM", "name": "Sporting KC OOH Walk-Through", "type": "call", "detail": "Google Meet w/ Javier & Haley (Sporting KC) · 12:00–1:00 PM"},
+  {"time": "1:00 PM", "name": "Meet Claude Duet: Your Proactive Agent for Work", "type": "call", "detail": "Webinar · 1:00–2:00 PM"},
+  {"time": "3:00 PM", "name": "Maids of KC 2027 Planning", "type": "call", "detail": "Zoom w/ Alyah, Stephanie & the Ramseys · 3:00–4:00 PM"},
+  {"time": "3:45 PM", "name": "REMINDER: Timesheets", "type": "meeting", "detail": "3:45–4:00 PM"}
 ];
 
 const TASKS_TODAY = [
-  {"name": "Pembroke App"},
-  {"name": "Make Cookies- St. Pauls"},
-  {"name": "Hemingway email to Patsy"},
-  {"name": "Tours For Gunner"},
-  {"name": "Post social"},
-  {"name": "Pay CR Taxes"},
-  {"name": "Pills"},
-  {"name": "Volunteering"},
-  {"name": "Isabella Pictures"}
+  {"name": "Vendor Invoices"},
+  {"name": "Checkbooks- Nov"},
+  {"name": "American Legion/ WNFR Refund"},
+  {"name": "Pay Personal Property Taxes-"},
+  {"name": "Raises"},
+  {"name": "Ashlee Status"},
+  {"name": "Enter All Receipts"},
+  {"name": "Process Maids Invoices"}
 ];
 
 const TASKS_OVERDUE = [
@@ -588,21 +588,26 @@ const TASKS_OVERDUE = [
   {"name": "Research New Phones", "date": "Nov 13"},
   {"name": "Pull down Shutterfly pics?", "date": "Nov 14"},
   {"name": "Ant Treatment", "date": "Nov 15"},
-  {"name": "reimburse cindy alterra savings for CR trip", "date": "Dec 10"},
   {"name": "Luxury Tax- CR", "date": "Dec 11"},
   {"name": "Legos", "date": "Dec 12"},
-  {"name": "Gymnastics", "date": "Dec 13"},
   {"name": "Gunner and Izzy Activities", "date": "Dec 13"},
   {"name": "Kids Activities-", "date": "Dec 13"},
-  {"name": "Raises", "date": "Dec 15"}
+  {"name": "Teacher gifts", "date": "Dec 16"},
+  {"name": "Woodruff refund", "date": "Dec 16"},
+  {"name": "Pembroke App", "date": "Dec 16"},
+  {"name": "Make Cookies- St. Pauls", "date": "Dec 16"},
+  {"name": "Tours For Gunner", "date": "Dec 16"},
+  {"name": "Post social", "date": "Dec 16"},
+  {"name": "Pills", "date": "Dec 16"},
+  {"name": "Isabella Pictures", "date": "Dec 16"}
 ];
 
 
-const DATA_REFRESH_TIME = "2026-12-16T05:25:00-06:00";
+const DATA_REFRESH_TIME = "2026-12-17T06:30:00-06:00";
 
 // HOROSCOPE — Capricorn, pulled daily from CHANI (chani.com/signs/capricorn)
-const HOROSCOPE_DATE = "December 16, 2026";
-const HOROSCOPE_DATA = "It’s adventure time. Over the past few weeks, you’ve been eager to bust out of your comfort zone. But with so many exciting paths to take, it can be hard to choose just one. Challenge yourself to do it anyway. Pick a research topic, course of study, or spiritual practice that excites you and double down. You have such a strong hunger for knowledge right now — don’t let it go to waste.";
+const HOROSCOPE_DATE = "December 17, 2026";
+const HOROSCOPE_DATA = "Say goodbye to shame. Everyone has things they’re not proud of, but those messy bits make us human. So celebrate yours today. You’re about to enter a new era, and it’s up to you to confront your shadow. So face that guilt complex or need for control head-on. That’s the first step to working through it.";
 
 // BIORHYTHMS — computed client-side from birthdate (auto-updates daily)
 const BIRTHDATE = "1976-01-14";
@@ -612,7 +617,7 @@ const BIRTHDATE = "1976-01-14";
 // Re-pulled fresh from Pinterest by the morning task. Last full pull: 2026-09-10
 // ============================================================
 
-// Pins organized by Pinterest section. cold re-scraped 2026-12-16 (30 of 30 pins). cool re-scraped 2026-12-10 (84 of 85 pins). casual re-scraped 2026-12-06 (30 of 32 pins).
+// Pins organized by Pinterest section. cold re-scraped 2026-12-17 (30 of 30 pins). cool re-scraped 2026-12-10 (84 of 85 pins). casual re-scraped 2026-12-06 (30 of 32 pins).
 // The morning scheduled task re-scrapes the day's section and rewrites these arrays.
 const OUTFITS_BY_SECTION = {
   cold: [
