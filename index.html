@@ -542,19 +542,31 @@
 // DATA — Updated by scheduled task each morning
 // ============================================================
 const CALENDAR_DATA = [
-  {"time": "10:00 AM", "name": "Reminder: Gunner works on his application essay question", "type": "meeting", "detail": "10:00–10:15 AM"}
+  {"time": "07:45 AM", "name": "Maids-Cleaning Red Star", "type": "meeting", "detail": "7:45–9:45 AM"},
+  {"time": "10:00 AM", "name": "Kazoo - DART | Rider Campaign", "type": "call", "detail": "Zoom · 10:00–11:00 AM"},
+  {"time": "10:00 AM", "name": "DART Meeting", "type": "meeting", "detail": "10:00–10:30 AM"},
+  {"time": "10:00 AM", "name": "DART/ Kazoo", "type": "call", "detail": "Zoom · 10:00–11:00 AM"},
+  {"time": "11:30 AM", "name": "Weekly Catch-Up", "type": "call", "detail": "Zoom · 11:30 AM–12:15 PM"},
+  {"time": "01:30 PM", "name": "Bi-Weekly Sync (Maids of KC, Ballet, Folly, Rocky's)", "type": "call", "detail": "Zoom · 1:30–2:00 PM"},
+  {"time": "04:00 PM", "name": "Hold- Dave Thornhill", "type": "meeting", "detail": "4:00–5:00 PM"}
 ];
 
 const TASKS_TODAY = [
-  {"name": "Shelby Gift"},
-  {"name": "Tours For Gunner"},
-  {"name": "Water House Plants"}
+  {"name": "Vendor Invoices"},
+  {"name": "Maids"},
+  {"name": "Payroll- Whiskey/ Kazoo"},
+  {"name": "Checkbooks- Nov"},
+  {"name": "BMW data plan at&T"},
+  {"name": "Woodruff refund"},
+  {"name": "Sporting OOH"},
+  {"name": "Crossroads-Refine City"},
+  {"name": "Pay Personal Property Taxes-"},
+  {"name": "Raises"}
 ];
 
 const TASKS_OVERDUE = [
   {"name": "Vespa", "date": "Apr 25, 2025"},
   {"name": "Personal To Dos", "date": "May 21, 2025"},
-  {"name": "Life Insurance", "date": "Aug 5, 2025"},
   {"name": "Art book", "date": "Jan 18"},
   {"name": "Hair videos", "date": "Jan 18"},
   {"name": "Clean up Computer", "date": "Jan 18"},
@@ -578,32 +590,21 @@ const TASKS_OVERDUE = [
   {"name": "Pull down Shutterfly pics?", "date": "Nov 14"},
   {"name": "Ant Treatment", "date": "Nov 15"},
   {"name": "Luxury Tax- CR", "date": "Dec 11"},
-  {"name": "Legos", "date": "Dec 12"},
   {"name": "Gunner and Izzy Activities", "date": "Dec 13"},
   {"name": "Kids Activities-", "date": "Dec 13"},
   {"name": "Post social", "date": "Dec 16"},
-  {"name": "Checkbooks- Nov", "date": "Dec 18"},
-  {"name": "Sporting OOH", "date": "Dec 18"},
-  {"name": "Pay Personal Property Taxes-", "date": "Dec 18"},
-  {"name": "Raises", "date": "Dec 18"},
-  {"name": "Pay Evergy Bill", "date": "Dec 18"},
-  {"name": "Meds", "date": "Dec 18"},
-  {"name": "Pay Water Bill", "date": "Dec 18"},
-  {"name": "RS AMEX", "date": "Dec 18"},
-  {"name": "Spire Payment", "date": "Dec 18"},
-  {"name": "Target bill", "date": "Dec 18"},
-  {"name": "BS AMEX (007)", "date": "Dec 18"},
-  {"name": "Gunner Y Care", "date": "Dec 19"},
-  {"name": "Pembroke App", "date": "Dec 19"},
-  {"name": "Christmas activities", "date": "Dec 19"}
+  {"name": "Shelby Gift", "date": "Dec 20"},
+  {"name": "Gunner Y Care", "date": "Dec 20"},
+  {"name": "Pembroke App", "date": "Dec 20"},
+  {"name": "Tours For Gunner", "date": "Dec 20"}
 ];
 
 
-const DATA_REFRESH_TIME = "2026-12-20T05:15:00-06:00";
+const DATA_REFRESH_TIME = "2026-12-21T07:05:00-06:00";
 
 // HOROSCOPE — Capricorn, pulled daily from CHANI (chani.com/signs/capricorn)
-const HOROSCOPE_DATE = "December 20, 2026";
-const HOROSCOPE_DATA = "Grab your journal. Over the coming days, you can make serious progress on your healing. So reflect on any self-sabotaging patterns you want to break. Feel any hard feelings that come up. Or just silence your notifications and get some rest. The more you go inward this week, the more you’ll be rewarded.";
+const HOROSCOPE_DATE = "December 21, 2026";
+const HOROSCOPE_DATA = "Happy Solstice, and welcome to your season. Over the coming weeks, you’re in the cosmic spotlight. Embrace it. Prioritize the style choices, passion projects, and personal goals that make you feel your best. And go easy on yourself. If you feel pressured to prove how hard you can work, take that as a cue to relax. This month is your opportunity to reflect on your recent wins and recharge your batteries. It’ll set you up for success as you take on your wish list for the new year.";
 
 // BIORHYTHMS — computed client-side from birthdate (auto-updates daily)
 const BIRTHDATE = "1976-01-14";
@@ -613,7 +614,7 @@ const BIRTHDATE = "1976-01-14";
 // Re-pulled fresh from Pinterest by the morning task. Last full pull: 2026-09-10
 // ============================================================
 
-// Pins organized by Pinterest section. cold re-scraped 2026-12-17 (30 of 30 pins). cool re-scraped 2026-12-10 (84 of 85 pins). casual re-scraped 2026-12-06 (30 of 32 pins).
+// Pins organized by Pinterest section. cold re-scraped 2026-12-17 (30 of 30 pins). cool re-scraped 2026-12-21 (86 of 87 pins). casual re-scraped 2026-12-06 (30 of 32 pins).
 // The morning scheduled task re-scrapes the day's section and rewrites these arrays.
 const OUTFITS_BY_SECTION = {
   cold: [
@@ -649,6 +650,8 @@ const OUTFITS_BY_SECTION = {
     "https://i.pinimg.com/736x/1b/53/8a/1b538a1006a1da9517914d394b6c545f.jpg"
   ],
   cool: [
+    "https://i.pinimg.com/736x/4e/1f/80/4e1f80bc918ade50a529d86ee7b3a6d1.jpg",
+    "https://i.pinimg.com/736x/15/a1/64/15a1642bcc099b49c0aa96c868f1c2df.jpg",
     "https://i.pinimg.com/736x/c9/a7/e9/c9a7e9ea684db4bfa1272e189d251b8b.jpg",
     "https://i.pinimg.com/736x/d7/ba/01/d7ba0170398454fbfc05289ef9cf34b3.jpg",
     "https://i.pinimg.com/736x/74/c5/76/74c57688424b8d65b20358a418598d89.jpg",
@@ -923,6 +926,8 @@ const ALL_OUTFITS = [
   "https://i.pinimg.com/736x/82/4f/2d/824f2dee5108c50340db5f19038d94df.jpg",
   "https://i.pinimg.com/736x/07/31/b6/0731b6ff98f6d04a466e3fcddbc41696.jpg",
   "https://i.pinimg.com/736x/1b/53/8a/1b538a1006a1da9517914d394b6c545f.jpg",
+  "https://i.pinimg.com/736x/4e/1f/80/4e1f80bc918ade50a529d86ee7b3a6d1.jpg",
+  "https://i.pinimg.com/736x/15/a1/64/15a1642bcc099b49c0aa96c868f1c2df.jpg",
   "https://i.pinimg.com/736x/c9/a7/e9/c9a7e9ea684db4bfa1272e189d251b8b.jpg",
   "https://i.pinimg.com/736x/d7/ba/01/d7ba0170398454fbfc05289ef9cf34b3.jpg",
   "https://i.pinimg.com/736x/74/c5/76/74c57688424b8d65b20358a418598d89.jpg",
