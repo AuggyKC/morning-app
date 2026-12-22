@@ -542,26 +542,27 @@
 // DATA — Updated by scheduled task each morning
 // ============================================================
 const CALENDAR_DATA = [
-  {"time": "07:45 AM", "name": "Maids-Cleaning Red Star", "type": "meeting", "detail": "7:45–9:45 AM"},
-  {"time": "10:00 AM", "name": "Kazoo - DART | Rider Campaign", "type": "call", "detail": "Zoom · 10:00–11:00 AM"},
-  {"time": "10:00 AM", "name": "DART Meeting", "type": "meeting", "detail": "10:00–10:30 AM"},
-  {"time": "10:00 AM", "name": "DART/ Kazoo", "type": "call", "detail": "Zoom · 10:00–11:00 AM"},
-  {"time": "11:30 AM", "name": "Weekly Catch-Up", "type": "call", "detail": "Zoom · 11:30 AM–12:15 PM"},
-  {"time": "01:30 PM", "name": "Bi-Weekly Sync (Maids of KC, Ballet, Folly, Rocky's)", "type": "call", "detail": "Zoom · 1:30–2:00 PM"},
-  {"time": "04:00 PM", "name": "Hold- Dave Thornhill", "type": "meeting", "detail": "4:00–5:00 PM"}
+  {"time": "09:00 AM", "name": "Internal Status", "type": "call", "detail": "Zoom · 9:00–9:30 AM"},
+  {"time": "11:30 AM", "name": "Shelby", "type": "meeting", "detail": "11:30 AM–12:30 PM"},
+  {"time": "12:30 PM", "name": "LWVKC Board Meeting", "type": "call", "detail": "Zoom · 12:30–2:30 PM"}
 ];
 
 const TASKS_TODAY = [
   {"name": "Vendor Invoices"},
-  {"name": "Maids"},
-  {"name": "Payroll- Whiskey/ Kazoo"},
-  {"name": "Checkbooks- Nov"},
-  {"name": "BMW data plan at&T"},
+  {"name": "Status/ NB"},
+  {"name": "Contractor"},
+  {"name": "Dicks receipt"},
+  {"name": "Math Tutor- Parents Chain"},
+  {"name": "Ballet"},
   {"name": "Woodruff refund"},
-  {"name": "Sporting OOH"},
-  {"name": "Crossroads-Refine City"},
-  {"name": "Pay Personal Property Taxes-"},
-  {"name": "Raises"}
+  {"name": "Legos"},
+  {"name": "Hemingway Rent"},
+  {"name": "Hemingway email to Patsy"},
+  {"name": "Pay Evergy Bill"},
+  {"name": "Pay Discover"},
+  {"name": "Costa Rica"},
+  {"name": "Enter All Receipts"},
+  {"name": "Put Out Dumpster"}
 ];
 
 const TASKS_OVERDUE = [
@@ -590,21 +591,18 @@ const TASKS_OVERDUE = [
   {"name": "Pull down Shutterfly pics?", "date": "Nov 14"},
   {"name": "Ant Treatment", "date": "Nov 15"},
   {"name": "Luxury Tax- CR", "date": "Dec 11"},
-  {"name": "Gunner and Izzy Activities", "date": "Dec 13"},
-  {"name": "Kids Activities-", "date": "Dec 13"},
   {"name": "Post social", "date": "Dec 16"},
-  {"name": "Shelby Gift", "date": "Dec 20"},
-  {"name": "Gunner Y Care", "date": "Dec 20"},
-  {"name": "Pembroke App", "date": "Dec 20"},
-  {"name": "Tours For Gunner", "date": "Dec 20"}
+  {"name": "Checkbooks- Nov", "date": "Dec 21"},
+  {"name": "Shelby Gift", "date": "Dec 21"},
+  {"name": "Sporting OOH", "date": "Dec 21"}
 ];
 
 
-const DATA_REFRESH_TIME = "2026-12-21T07:05:00-06:00";
+const DATA_REFRESH_TIME = "2026-12-22T08:02:00-06:00";
 
 // HOROSCOPE — Capricorn, pulled daily from CHANI (chani.com/signs/capricorn)
-const HOROSCOPE_DATE = "December 21, 2026";
-const HOROSCOPE_DATA = "Happy Solstice, and welcome to your season. Over the coming weeks, you’re in the cosmic spotlight. Embrace it. Prioritize the style choices, passion projects, and personal goals that make you feel your best. And go easy on yourself. If you feel pressured to prove how hard you can work, take that as a cue to relax. This month is your opportunity to reflect on your recent wins and recharge your batteries. It’ll set you up for success as you take on your wish list for the new year.";
+const HOROSCOPE_DATE = "December 22, 2026";
+const HOROSCOPE_DATA = "The next few days might feel like one big question mark. Maybe you’re confused about your identity. Or maybe you’re struggling to pin down your personal goals. This isn’t the end of the world, so try not to let it shake your confidence. As thick as the fog is now, it won’t be this way forever. Hold tight.";
 
 // BIORHYTHMS — computed client-side from birthdate (auto-updates daily)
 const BIRTHDATE = "1976-01-14";
@@ -614,7 +612,7 @@ const BIRTHDATE = "1976-01-14";
 // Re-pulled fresh from Pinterest by the morning task. Last full pull: 2026-09-10
 // ============================================================
 
-// Pins organized by Pinterest section. cold re-scraped 2026-12-17 (30 of 30 pins). cool re-scraped 2026-12-21 (86 of 87 pins). casual re-scraped 2026-12-06 (30 of 32 pins).
+// Pins organized by Pinterest section. cold re-scraped 2026-12-17 (30 of 30 pins). cool re-scraped 2026-12-21 (86 of 87 pins). warm re-scraped 2026-12-22 (52 of 52 pins). casual re-scraped 2026-12-06 (30 of 32 pins).
 // The morning scheduled task re-scrapes the day's section and rewrites these arrays.
 const OUTFITS_BY_SECTION = {
   cold: [
