@@ -542,27 +542,22 @@
 // DATA — Updated by scheduled task each morning
 // ============================================================
 const CALENDAR_DATA = [
-  {"time": "09:00 AM", "name": "Internal Status", "type": "call", "detail": "Zoom · 9:00–9:30 AM"},
-  {"time": "11:30 AM", "name": "Shelby", "type": "meeting", "detail": "11:30 AM–12:30 PM"},
-  {"time": "12:30 PM", "name": "LWVKC Board Meeting", "type": "call", "detail": "Zoom · 12:30–2:30 PM"}
+  {"time": "All Day", "name": "Trash Day- Office", "type": "allday", "detail": "All day"},
+  {"time": "07:00 AM", "name": "Bring Frankee's gift", "type": "meeting", "detail": "7:00–7:15 AM"},
+  {"time": "09:00 AM", "name": "DART Kickoff", "type": "call", "detail": "Google Meet · Red Star MCR · 9:00–9:15 AM"}
 ];
 
 const TASKS_TODAY = [
   {"name": "Vendor Invoices"},
-  {"name": "Status/ NB"},
-  {"name": "Contractor"},
-  {"name": "Dicks receipt"},
-  {"name": "Math Tutor- Parents Chain"},
+  {"name": "Deposit Checks / Profit Tracking"},
+  {"name": "oil treament"},
   {"name": "Ballet"},
-  {"name": "Woodruff refund"},
-  {"name": "Legos"},
   {"name": "Hemingway Rent"},
-  {"name": "Hemingway email to Patsy"},
-  {"name": "Pay Evergy Bill"},
-  {"name": "Pay Discover"},
-  {"name": "Costa Rica"},
-  {"name": "Enter All Receipts"},
-  {"name": "Put Out Dumpster"}
+  {"name": "WNFR Refund"},
+  {"name": "Sporting OOH"},
+  {"name": "DART"},
+  {"name": "Raises"},
+  {"name": "Costa Rica"}
 ];
 
 const TASKS_OVERDUE = [
@@ -590,19 +585,16 @@ const TASKS_OVERDUE = [
   {"name": "Research New Phones", "date": "Nov 13"},
   {"name": "Pull down Shutterfly pics?", "date": "Nov 14"},
   {"name": "Ant Treatment", "date": "Nov 15"},
-  {"name": "Luxury Tax- CR", "date": "Dec 11"},
-  {"name": "Post social", "date": "Dec 16"},
-  {"name": "Checkbooks- Nov", "date": "Dec 21"},
-  {"name": "Shelby Gift", "date": "Dec 21"},
-  {"name": "Sporting OOH", "date": "Dec 21"}
+  {"name": "Checkbooks- Nov", "date": "Dec 22"},
+  {"name": "Legos", "date": "Dec 22"}
 ];
 
 
-const DATA_REFRESH_TIME = "2026-12-22T08:02:00-06:00";
+const DATA_REFRESH_TIME = "2026-12-23T09:00:48-06:00";
 
 // HOROSCOPE — Capricorn, pulled daily from CHANI (chani.com/signs/capricorn)
-const HOROSCOPE_DATE = "December 22, 2026";
-const HOROSCOPE_DATA = "The next few days might feel like one big question mark. Maybe you’re confused about your identity. Or maybe you’re struggling to pin down your personal goals. This isn’t the end of the world, so try not to let it shake your confidence. As thick as the fog is now, it won’t be this way forever. Hold tight.";
+const HOROSCOPE_DATE = "December 23, 2026";
+const HOROSCOPE_DATA = "The Full Moon in Cancer is lighting up the good, the bad, and the ugly of your close connections. So get vulnerable with your partner or bestie, even if it scares you. Share what you love about your bond. And be gentle but direct about what’s not working. Taking off the rose-colored glasses is no fun, but it’s important to face reality. Otherwise, how would you and your loved ones know what to work on together?";
 
 // BIORHYTHMS — computed client-side from birthdate (auto-updates daily)
 const BIRTHDATE = "1976-01-14";
