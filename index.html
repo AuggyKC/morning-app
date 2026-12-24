@@ -542,59 +542,42 @@
 // DATA — Updated by scheduled task each morning
 // ============================================================
 const CALENDAR_DATA = [
-  {"time": "All Day", "name": "Trash Day- Office", "type": "allday", "detail": "All day"},
-  {"time": "07:00 AM", "name": "Bring Frankee's gift", "type": "meeting", "detail": "7:00–7:15 AM"},
-  {"time": "09:00 AM", "name": "DART Kickoff", "type": "call", "detail": "Google Meet · Red Star MCR · 9:00–9:15 AM"}
+  {"time": "01:30 PM", "name": "SKC/Kazoo - Bi-Weekly Touchbase", "type": "call", "detail": "Declined · Zoom · 1:30–1:45 PM"}
 ];
 
 const TASKS_TODAY = [
-  {"name": "Vendor Invoices"},
-  {"name": "Deposit Checks / Profit Tracking"},
-  {"name": "oil treament"},
-  {"name": "Ballet"},
-  {"name": "Hemingway Rent"},
-  {"name": "WNFR Refund"},
-  {"name": "Sporting OOH"},
-  {"name": "DART"},
-  {"name": "Raises"},
+  {"name": "Checkbooks- Nov"},
+  {"name": "Return Shoes"},
+  {"name": "Gunner Y Care"},
+  {"name": "Pembroke App"},
+  {"name": "Crossroads-Refine City"},
+  {"name": "Tours For Gunner"},
+  {"name": "Post social"},
   {"name": "Costa Rica"}
 ];
 
 const TASKS_OVERDUE = [
   {"name": "Vespa", "date": "Apr 25, 2025"},
-  {"name": "Personal To Dos", "date": "May 21, 2025"},
   {"name": "Art book", "date": "Jan 18"},
   {"name": "Hair videos", "date": "Jan 18"},
   {"name": "Clean up Computer", "date": "Jan 18"},
   {"name": "Building To Dos", "date": "Jan 22"},
-  {"name": "Wbe", "date": "Jan 22"},
-  {"name": "Video Tapes", "date": "Feb 7"},
   {"name": "50th", "date": "Feb 7"},
   {"name": "QB costs/ Alternative", "date": "Aug 30"},
   {"name": "Owl- unhook screen", "date": "Aug 30"},
   {"name": "Heart appt", "date": "Aug 30"},
   {"name": "Build Auditing Product", "date": "Aug 31"},
-  {"name": "AI", "date": "Sep 4"},
   {"name": "Client communication", "date": "Sep 6"},
   {"name": "Post Starlight", "date": "Sep 9"},
-  {"name": "ALCON CARD", "date": "Sep 13"},
-  {"name": "Oil Treatment", "date": "Sep 26"},
-  {"name": "Apple Arcade games", "date": "Sep 26"},
-  {"name": "Mouse poison", "date": "Nov 13"},
-  {"name": "AI Marketing", "date": "Nov 13"},
-  {"name": "Research New Phones", "date": "Nov 13"},
-  {"name": "Pull down Shutterfly pics?", "date": "Nov 14"},
-  {"name": "Ant Treatment", "date": "Nov 15"},
-  {"name": "Checkbooks- Nov", "date": "Dec 22"},
-  {"name": "Legos", "date": "Dec 22"}
+  {"name": "ALCON CARD", "date": "Sep 13"}
 ];
 
 
-const DATA_REFRESH_TIME = "2026-12-23T09:00:48-06:00";
+const DATA_REFRESH_TIME = "2026-12-24T05:15:00-06:00";
 
 // HOROSCOPE — Capricorn, pulled daily from CHANI (chani.com/signs/capricorn)
-const HOROSCOPE_DATE = "December 23, 2026";
-const HOROSCOPE_DATA = "The Full Moon in Cancer is lighting up the good, the bad, and the ugly of your close connections. So get vulnerable with your partner or bestie, even if it scares you. Share what you love about your bond. And be gentle but direct about what’s not working. Taking off the rose-colored glasses is no fun, but it’s important to face reality. Otherwise, how would you and your loved ones know what to work on together?";
+const HOROSCOPE_DATE = "December 24, 2026";
+const HOROSCOPE_DATA = "Ready to make some money moves? For months now, you’ve been investing in your talents, finances, and other resources. And that growth will continue into the new year. Until then, get clear on what you want to call in for the next 12 months. Maybe you’re eager to widen your skillset or finally get that raise. Set some intentions. 2027 is looking abundant already.";
 
 // BIORHYTHMS — computed client-side from birthdate (auto-updates daily)
 const BIRTHDATE = "1976-01-14";
@@ -604,7 +587,7 @@ const BIRTHDATE = "1976-01-14";
 // Re-pulled fresh from Pinterest by the morning task. Last full pull: 2026-09-10
 // ============================================================
 
-// Pins organized by Pinterest section. cold re-scraped 2026-12-17 (30 of 30 pins). cool re-scraped 2026-12-21 (86 of 87 pins). warm re-scraped 2026-12-22 (52 of 52 pins). casual re-scraped 2026-12-06 (30 of 32 pins).
+// Pins organized by Pinterest section. cold re-scraped 2026-12-24 (30 of 30 pins). cool re-scraped 2026-12-21 (86 of 87 pins). warm re-scraped 2026-12-22 (52 of 52 pins). casual re-scraped 2026-12-06 (30 of 32 pins).
 // The morning scheduled task re-scrapes the day's section and rewrites these arrays.
 const OUTFITS_BY_SECTION = {
   cold: [
