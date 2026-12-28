@@ -542,12 +542,25 @@
 // DATA — Updated by scheduled task each morning
 // ============================================================
 const CALENDAR_DATA = [
-  {"time": "All Day", "name": "Salina", "type": "allday", "detail": "Dec 25–27"}
+  {"time": "7:00 AM", "name": "REMINDER: All invoices should be entered and matched from previous month", "type": "meeting", "detail": "7:00–8:00 AM"},
+  {"time": "7:45 AM", "name": "Maids-Cleaning Red Star", "type": "meeting", "detail": "7:45–9:45 AM"},
+  {"time": "9:00 AM", "name": "Maids- Home", "type": "meeting", "detail": "9:00–11:00 AM"},
+  {"time": "2:00 PM", "name": "Treatment", "type": "meeting", "detail": "2:00–3:00 PM"}
 ];
 
 const TASKS_TODAY = [
-  {"name": "Meds"},
-  {"name": "RS Water Plants"}
+  {"name": "Vendor Invoices"},
+  {"name": "Check invoices"},
+  {"name": "OT Login"},
+  {"name": "Math Tutor"},
+  {"name": "RENEW TAGS"},
+  {"name": "Legos"},
+  {"name": "AI Marketing"},
+  {"name": "DART"},
+  {"name": "Research New Phones"},
+  {"name": "Video Tapes"},
+  {"name": "Airbnb Money"},
+  {"name": "Rent - Nov"}
 ];
 
 const TASKS_OVERDUE = [
@@ -571,15 +584,24 @@ const TASKS_OVERDUE = [
   {"name": "Crossroads-Refine City", "date": "Dec 24"},
   {"name": "Tours For Gunner", "date": "Dec 24"},
   {"name": "Post social", "date": "Dec 24"},
-  {"name": "Costa Rica", "date": "Dec 24"}
+  {"name": "Costa Rica", "date": "Dec 24"},
+  {"name": "Meds", "date": "Dec 25"},
+  {"name": "RS Water Plants", "date": "Dec 25"},
+  {"name": "Christmas activities", "date": "Dec 26"},
+  {"name": "Hair", "date": "Dec 27"},
+  {"name": "Gunner and Izzy Activities", "date": "Dec 27"},
+  {"name": "Kids Activities-", "date": "Dec 27"},
+  {"name": "Water House Plants", "date": "Dec 27"},
+  {"name": "Measure kids", "date": "Dec 27"},
+  {"name": "Personal To Dos", "date": "Dec 27"}
 ];
 
 
-const DATA_REFRESH_TIME = "2026-12-25T05:12:00-06:00";
+const DATA_REFRESH_TIME = "2026-12-28T08:39:00-06:00";
 
 // HOROSCOPE — Capricorn, pulled daily from CHANI (chani.com/signs/capricorn)
-const HOROSCOPE_DATE = "December 25, 2026";
-const HOROSCOPE_DATA = "You deserve to take up space. And for the next few weeks, that might come more naturally to you. So express yourself. Wear, say, and do whatever helps you feel confident. And if something’s not working for you, don’t be afraid to speak up. It’s time to be on your own side.";
+const HOROSCOPE_DATE = "December 28, 2026";
+const HOROSCOPE_DATA = "You are your own biggest critic. And today, your inner dialogue might be a little harsh. It’s fine to have high standards for yourself, but growth requires awkward stages. So do your best to counter them with grace and compassion. You’re allowed to be a work in progress.";
 
 // BIORHYTHMS — computed client-side from birthdate (auto-updates daily)
 const BIRTHDATE = "1976-01-14";
@@ -589,10 +611,11 @@ const BIRTHDATE = "1976-01-14";
 // Re-pulled fresh from Pinterest by the morning task. Last full pull: 2026-09-10
 // ============================================================
 
-// Pins organized by Pinterest section. cold re-scraped 2026-12-24 (30 of 30 pins). cool re-scraped 2026-12-21 (86 of 87 pins). warm re-scraped 2026-12-22 (52 of 52 pins). casual re-scraped 2026-12-06 (30 of 32 pins).
+// Pins organized by Pinterest section. cold re-scraped 2026-12-28 (31 of 31 pins). cool re-scraped 2026-12-21 (86 of 87 pins). warm re-scraped 2026-12-22 (52 of 52 pins). casual re-scraped 2026-12-06 (30 of 32 pins).
 // The morning scheduled task re-scrapes the day's section and rewrites these arrays.
 const OUTFITS_BY_SECTION = {
   cold: [
+    "https://i.pinimg.com/736x/66/3f/fa/663ffaad55bce22725d0bda6b1f17a6d.jpg",
     "https://i.pinimg.com/736x/68/ce/7b/68ce7b07f1073b1809e896b26d54aeeb.jpg",
     "https://i.pinimg.com/736x/aa/c5/1d/aac51d55e966d3ce1019ef047c22bbea.jpg",
     "https://i.pinimg.com/736x/99/03/a8/9903a8f7dbf139177dd62f5e48907cf3.jpg",
@@ -871,6 +894,7 @@ const OUTFITS_BY_SECTION = {
 };
 
 const ALL_OUTFITS = [
+  "https://i.pinimg.com/736x/66/3f/fa/663ffaad55bce22725d0bda6b1f17a6d.jpg",
   "https://i.pinimg.com/736x/68/ce/7b/68ce7b07f1073b1809e896b26d54aeeb.jpg",
   "https://i.pinimg.com/736x/aa/c5/1d/aac51d55e966d3ce1019ef047c22bbea.jpg",
   "https://i.pinimg.com/736x/99/03/a8/9903a8f7dbf139177dd62f5e48907cf3.jpg",
