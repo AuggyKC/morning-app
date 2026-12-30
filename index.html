@@ -542,23 +542,23 @@
 // DATA — Updated by scheduled task each morning
 // ============================================================
 const CALENDAR_DATA = [
-  {"time": "11:30 AM", "name": "Shelby", "type": "meeting", "detail": "11:30 AM–12:30 PM"}
+  {"time": "All Day", "name": "Trash Day- Office", "type": "allday", "detail": "All day"},
+  {"time": "10:00 AM", "name": "Nails", "type": "meeting", "detail": "10:00 AM–12:00 PM"}
 ];
 
 const TASKS_TODAY = [
+  {"name": "AI"},
   {"name": "Vendor Invoices"},
-  {"name": "Deposit Checks / Profit Tracking"},
-  {"name": "Check invoices"},
-  {"name": "OT Login"},
-  {"name": "Hemingway Rent"},
-  {"name": "Sporting OOH"},
-  {"name": "DART"},
-  {"name": "Airbnb Money"},
-  {"name": "Reimburse from Kazoo to Cindy for phone"},
-  {"name": "Costa Rica"},
-  {"name": "Volunteering"},
-  {"name": "Enter All Receipts"},
-  {"name": "Put Out Dumpster"}
+  {"name": "Repay Mortgage?"},
+  {"name": "Math Tutor"},
+  {"name": "Westside Property Tax Bill"},
+  {"name": "Invisalign"},
+  {"name": "WNFR Refund"},
+  {"name": "Pull down Shutterfly pics?"},
+  {"name": "Brazil Sporting Trip"},
+  {"name": "Luxury Tax- CR"},
+  {"name": "Pills"},
+  {"name": "Process Maids Invoices"}
 ];
 
 const TASKS_OVERDUE = [
@@ -589,15 +589,20 @@ const TASKS_OVERDUE = [
   {"name": "Crossroads-Refine City", "date": "Dec 28"},
   {"name": "AI Marketing", "date": "Dec 28"},
   {"name": "Research New Phones", "date": "Dec 28"},
-  {"name": "Video Tapes", "date": "Dec 28"}
+  {"name": "Video Tapes", "date": "Dec 28"},
+  {"name": "DART", "date": "Dec 29"},
+  {"name": "Reimburse from Kazoo to Cindy for phone", "date": "Dec 29"},
+  {"name": "Costa Rica", "date": "Dec 29"},
+  {"name": "Enter All Receipts", "date": "Dec 29"},
+  {"name": "Put Out Dumpster", "date": "Dec 29"}
 ];
 
 
-const DATA_REFRESH_TIME = "2026-12-29T06:28:00-06:00";
+const DATA_REFRESH_TIME = "2026-12-30T05:11:39-06:00";
 
 // HOROSCOPE — Capricorn, pulled daily from CHANI (chani.com/signs/capricorn)
-const HOROSCOPE_DATE = "December 29, 2026";
-const HOROSCOPE_DATA = "Your social life might feel strained today. If charged interactions leave you stressed or upset, feel your feelings. But don’t just stop there. Whatever’s surfacing right now is helping you make necessary changes. Maybe you need to set a boundary, give an apology, or re-evaluate a friendship. Do it, even if it’s scary. Let this tension be productive, not just frustrating.";
+const HOROSCOPE_DATE = "December 30, 2026";
+const HOROSCOPE_DATA = "Today is just one of those days. Maybe you’re steeped in self-doubt, or feeling too sluggish to get anything done. Whatever it is, go easy on yourself. Dwelling on your shortcomings or replaying past setbacks won’t help — it will actually make you miserable. The kinder you talk to yourself, the easier it will be to move past this moment.";
 
 // BIORHYTHMS — computed client-side from birthdate (auto-updates daily)
 const BIRTHDATE = "1976-01-14";
@@ -607,7 +612,7 @@ const BIRTHDATE = "1976-01-14";
 // Re-pulled fresh from Pinterest by the morning task. Last full pull: 2026-09-10
 // ============================================================
 
-// Pins organized by Pinterest section. cold re-scraped 2026-12-28 (31 of 31 pins). cool re-scraped 2026-12-21 (86 of 87 pins). warm re-scraped 2026-12-22 (52 of 52 pins). casual re-scraped 2026-12-06 (30 of 32 pins).
+// Pins organized by Pinterest section. cold re-scraped 2026-12-28 (31 of 31 pins). cool re-scraped 2026-12-30 (86 of 87 pins). warm re-scraped 2026-12-22 (52 of 52 pins). casual re-scraped 2026-12-06 (30 of 32 pins).
 // The morning scheduled task re-scrapes the day's section and rewrites these arrays.
 const OUTFITS_BY_SECTION = {
   cold: [
