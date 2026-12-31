@@ -542,23 +542,24 @@
 // DATA — Updated by scheduled task each morning
 // ============================================================
 const CALENDAR_DATA = [
-  {"time": "All Day", "name": "Trash Day- Office", "type": "allday", "detail": "All day"},
-  {"time": "10:00 AM", "name": "Nails", "type": "meeting", "detail": "10:00 AM–12:00 PM"}
+  {"time": "All Day", "name": "Previous Month's Vendor Invoices Due", "type": "allday", "detail": "All day"},
+  {"time": "11:00 AM", "name": "NOON Year's Eve Family Pack - 4 Tickets", "type": "meeting", "detail": "11:00 AM–12:00 PM • 1100 N 98th St., Kansas City, KS"},
+  {"time": "3:45 PM", "name": "REMINDER: Timesheets", "type": "meeting", "detail": "3:45 PM–4:00 PM"}
 ];
 
 const TASKS_TODAY = [
-  {"name": "AI"},
   {"name": "Vendor Invoices"},
-  {"name": "Repay Mortgage?"},
-  {"name": "Math Tutor"},
-  {"name": "Westside Property Tax Bill"},
-  {"name": "Invisalign"},
-  {"name": "WNFR Refund"},
-  {"name": "Pull down Shutterfly pics?"},
-  {"name": "Brazil Sporting Trip"},
+  {"name": "AI"},
+  {"name": "Measure kids"},
+  {"name": "Raises"},
+  {"name": "Video Tapes"},
   {"name": "Luxury Tax- CR"},
-  {"name": "Pills"},
-  {"name": "Process Maids Invoices"}
+  {"name": "Crossroads-Refine City"},
+  {"name": "Legos"},
+  {"name": "Gunner Y Care"},
+  {"name": "Westside Property Tax Bill"},
+  {"name": "Math Tutor"},
+  {"name": "Surveliiance-"}
 ];
 
 const TASKS_OVERDUE = [
@@ -575,34 +576,27 @@ const TASKS_OVERDUE = [
   {"name": "Client communication", "date": "Sep 6"},
   {"name": "Post Starlight", "date": "Sep 9"},
   {"name": "ALCON CARD", "date": "Sep 13"},
-  {"name": "Hair", "date": "Dec 27"},
   {"name": "Tours For Gunner", "date": "Dec 27"},
   {"name": "Gunner and Izzy Activities", "date": "Dec 27"},
   {"name": "Kids Activities-", "date": "Dec 27"},
   {"name": "Water House Plants", "date": "Dec 27"},
-  {"name": "Measure kids", "date": "Dec 27"},
   {"name": "Personal To Dos", "date": "Dec 27"},
-  {"name": "RENEW TAGS", "date": "Dec 28"},
-  {"name": "Gunner Y Care", "date": "Dec 28"},
-  {"name": "Legos", "date": "Dec 28"},
-  {"name": "Pembroke App", "date": "Dec 28"},
-  {"name": "Crossroads-Refine City", "date": "Dec 28"},
   {"name": "AI Marketing", "date": "Dec 28"},
   {"name": "Research New Phones", "date": "Dec 28"},
-  {"name": "Video Tapes", "date": "Dec 28"},
-  {"name": "DART", "date": "Dec 29"},
-  {"name": "Reimburse from Kazoo to Cindy for phone", "date": "Dec 29"},
-  {"name": "Costa Rica", "date": "Dec 29"},
-  {"name": "Enter All Receipts", "date": "Dec 29"},
-  {"name": "Put Out Dumpster", "date": "Dec 29"}
+  {"name": "DART", "date": "Dec 30"},
+  {"name": "Costa Rica", "date": "Dec 30"},
+  {"name": "Enter All Receipts", "date": "Dec 30"},
+  {"name": "RENEW TAGS", "date": "Dec 30"},
+  {"name": "OT Login", "date": "Dec 30"},
+  {"name": "Put Out Dumpster", "date": "Dec 30"}
 ];
 
 
-const DATA_REFRESH_TIME = "2026-12-30T05:11:39-06:00";
+const DATA_REFRESH_TIME = "2026-12-31T05:11:03-06:00";
 
 // HOROSCOPE — Capricorn, pulled daily from CHANI (chani.com/signs/capricorn)
-const HOROSCOPE_DATE = "December 30, 2026";
-const HOROSCOPE_DATA = "Today is just one of those days. Maybe you’re steeped in self-doubt, or feeling too sluggish to get anything done. Whatever it is, go easy on yourself. Dwelling on your shortcomings or replaying past setbacks won’t help — it will actually make you miserable. The kinder you talk to yourself, the easier it will be to move past this moment.";
+const HOROSCOPE_DATE = "December 31, 2026";
+const HOROSCOPE_DATA = "If you want something, go get it. You’ve got energy to spare today, and it’s time to invest in yourself. Maybe that means assembling a fabulous outfit or grinding toward a personal goal. Choose one task and give it your all. And try not to judge your progress. This isn’t about keeping up appearances or achieving anything huge — it’s about putting yourself first.";
 
 // BIORHYTHMS — computed client-side from birthdate (auto-updates daily)
 const BIRTHDATE = "1976-01-14";
